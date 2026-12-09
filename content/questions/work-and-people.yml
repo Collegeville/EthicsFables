@@ -23,8 +23,8 @@
     facts or values is the first step in settling it, or in disagreeing well.
   sources: [oecd-ai-2024]
   moral: Before you argue, find out whether you disagree on facts or on values.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: wrk-002
   type: work-and-people
@@ -64,5 +64,5 @@
     labour market transition, and put inclusive growth and well-being among their principles.
   sources: [oecd-ai-2024]
   moral: When thoughtful people disagree, be wary of anyone who says it's settled.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

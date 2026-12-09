@@ -181,8 +181,10 @@ test('the 40 seed questions came from ResearchFables, reviewed, with their origi
   assert.equal(new Set(seeds.map((q) => q.origin)).size, 40);
 });
 
-test('every new question is a draft until Mike reviews it', () => {
-  for (const q of loadContent().questions.filter((x) => !x.origin)) assert.equal(q.review, 'draft', q.id);
+test('every new question is a draft, or was reviewed by Mike', () => {
+  for (const q of loadContent().questions.filter((x) => !x.origin)) {
+    assert.ok(q.review === 'draft' || (q.review === 'reviewed' && q.reviewed_by === 'MAH'), q.id);
+  }
 });
 
 test('every type follows the AI rule: no percentages or AI tool names', () => {

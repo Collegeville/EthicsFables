@@ -166,8 +166,8 @@
     users start with MAP, and the process should be iterative.
   sources: [nist-ai-rmf-2023]
   moral: Responsibility for AI starts with how an organization governs it, not with the test results.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: acc-009
   type: accountability
@@ -186,8 +186,8 @@
     Buying a tool doesn't buy away the responsibility for using it.
   sources: [nist-ai-rmf-2023]
   moral: You can buy a tool, but not an excuse.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: acc-010
   type: accountability
@@ -210,8 +210,8 @@
     wrong. Even a small error rate lands on real people.
   sources: [nist-ai-rmf-2023]
   moral: Ask what happens to the people the system gets wrong.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: acc-011
   type: accountability

@@ -1425,7 +1425,7 @@ window.ETHICSFABLES_PREVIEW = {
       }
      ],
      "moral": "Leaving a field out doesn't leave its pattern out.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "ef-d-0014b",
@@ -1459,7 +1459,7 @@ window.ETHICSFABLES_PREVIEW = {
       }
      ],
      "moral": "Removing the name doesn't remove the person.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "ef-d-0014c",
@@ -1488,7 +1488,7 @@ window.ETHICSFABLES_PREVIEW = {
       }
      ],
      "moral": "Responsibility for AI starts with how an organization governs it, not with the test results.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "ef-d-0014d",
@@ -1517,10 +1517,10 @@ window.ETHICSFABLES_PREVIEW = {
       }
      ],
      "moral": "Transparency lets you check a system; it doesn't check it for you.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "ef-d-0015",
@@ -1586,7 +1586,7 @@ window.ETHICSFABLES_PREVIEW = {
       }
      ],
      "moral": "Before you argue, find out whether you disagree on facts or on values.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "ef-d-0015c",
@@ -1649,10 +1649,10 @@ window.ETHICSFABLES_PREVIEW = {
       }
      ],
      "moral": "An average can hide the people a system fails.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "ef-d-0016",
@@ -1718,7 +1718,7 @@ window.ETHICSFABLES_PREVIEW = {
       }
      ],
      "moral": "You can buy a tool, but not an excuse.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "ef-d-0016c",
@@ -1751,10 +1751,10 @@ window.ETHICSFABLES_PREVIEW = {
       }
      ],
      "moral": "People deserve to know when they're talking to a machine.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "ef-d-0017",
@@ -1791,7 +1791,7 @@ window.ETHICSFABLES_PREVIEW = {
       }
      ],
      "moral": "Findable isn't the same as yours to use.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "ef-d-0017b",
@@ -1854,10 +1854,10 @@ window.ETHICSFABLES_PREVIEW = {
       }
      ],
      "moral": "Balanced numbers are a start, not the finish.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "ef-d-0018",
@@ -1928,7 +1928,7 @@ window.ETHICSFABLES_PREVIEW = {
       }
      ],
      "moral": "Ask what happens to the people the system gets wrong.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "ef-d-0018c",
@@ -1956,10 +1956,10 @@ window.ETHICSFABLES_PREVIEW = {
       }
      ],
      "moral": "Showing the parts isn't the same as explaining the decision.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "ef-d-0019",
@@ -1995,7 +1995,7 @@ window.ETHICSFABLES_PREVIEW = {
       }
      ],
      "moral": "When thoughtful people disagree, be wary of anyone who says it's settled.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "ef-d-0019b",
@@ -2023,7 +2023,7 @@ window.ETHICSFABLES_PREVIEW = {
       }
      ],
      "moral": "Bias lives in data, in organizations, and in us.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "ef-d-0019c",
@@ -2055,7 +2055,7 @@ window.ETHICSFABLES_PREVIEW = {
      "review": "draft"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "ef-d-0020",
@@ -2121,7 +2121,7 @@ window.ETHICSFABLES_PREVIEW = {
       }
      ],
      "moral": "A decision people can't question is a decision they can't correct.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "ef-d-0020c",
@@ -2150,10 +2150,10 @@ window.ETHICSFABLES_PREVIEW = {
       }
      ],
      "moral": "Ask who's affected, and whether the past you're learning from was fair.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "ef-d-0021",
@@ -2224,7 +2224,7 @@ window.ETHICSFABLES_PREVIEW = {
       }
      ],
      "moral": "Hard to define isn't the same as impossible to manage.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "ef-d-0021c",
@@ -2253,10 +2253,10 @@ window.ETHICSFABLES_PREVIEW = {
       }
      ],
      "moral": "Judge a system by what it does, not what its builders meant.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   }
  ],
  "unlimited": [
@@ -3688,8 +3688,8 @@ window.ETHICSFABLES_PREVIEW = {
     }
    ],
    "moral": "Responsibility for AI starts with how an organization governs it, not with the test results.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "ef-u-acc-009",
@@ -3722,8 +3722,8 @@ window.ETHICSFABLES_PREVIEW = {
     }
    ],
    "moral": "You can buy a tool, but not an excuse.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "ef-u-acc-010",
@@ -3756,8 +3756,8 @@ window.ETHICSFABLES_PREVIEW = {
     }
    ],
    "moral": "Ask what happens to the people the system gets wrong.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "ef-u-acc-011",
@@ -3858,8 +3858,8 @@ window.ETHICSFABLES_PREVIEW = {
     }
    ],
    "moral": "Findable isn't the same as yours to use.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "ef-u-fai-001",
@@ -3892,8 +3892,8 @@ window.ETHICSFABLES_PREVIEW = {
     }
    ],
    "moral": "Leaving a field out doesn't leave its pattern out.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "ef-u-fai-002",
@@ -3931,8 +3931,8 @@ window.ETHICSFABLES_PREVIEW = {
     }
    ],
    "moral": "An average can hide the people a system fails.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "ef-u-fai-003",
@@ -3965,8 +3965,8 @@ window.ETHICSFABLES_PREVIEW = {
     }
    ],
    "moral": "Balanced numbers are a start, not the finish.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "ef-u-fai-004",
@@ -3998,8 +3998,8 @@ window.ETHICSFABLES_PREVIEW = {
     }
    ],
    "moral": "Bias lives in data, in organizations, and in us.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "ef-u-fai-005",
@@ -4032,8 +4032,8 @@ window.ETHICSFABLES_PREVIEW = {
     }
    ],
    "moral": "Ask who's affected, and whether the past you're learning from was fair.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "ef-u-fai-006",
@@ -4066,8 +4066,8 @@ window.ETHICSFABLES_PREVIEW = {
     }
    ],
    "moral": "Hard to define isn't the same as impossible to manage.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "ef-u-fai-007",
@@ -4100,8 +4100,8 @@ window.ETHICSFABLES_PREVIEW = {
     }
    ],
    "moral": "Judge a system by what it does, not what its builders meant.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "ef-u-int-015",
@@ -4173,8 +4173,8 @@ window.ETHICSFABLES_PREVIEW = {
     }
    ],
    "moral": "Removing the name doesn't remove the person.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "ef-u-pri-008",
@@ -4353,8 +4353,8 @@ window.ETHICSFABLES_PREVIEW = {
     }
    ],
    "moral": "Transparency lets you check a system; it doesn't check it for you.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "ef-u-tra-007",
@@ -4391,8 +4391,8 @@ window.ETHICSFABLES_PREVIEW = {
     }
    ],
    "moral": "People deserve to know when they're talking to a machine.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "ef-u-tra-008",
@@ -4424,8 +4424,8 @@ window.ETHICSFABLES_PREVIEW = {
     }
    ],
    "moral": "Showing the parts isn't the same as explaining the decision.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "ef-u-tra-009",
@@ -4458,8 +4458,8 @@ window.ETHICSFABLES_PREVIEW = {
     }
    ],
    "moral": "A decision people can't question is a decision they can't correct.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "ef-u-wrk-001",
@@ -4492,8 +4492,8 @@ window.ETHICSFABLES_PREVIEW = {
     }
    ],
    "moral": "Before you argue, find out whether you disagree on facts or on values.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "ef-u-wrk-002",
@@ -4564,8 +4564,8 @@ window.ETHICSFABLES_PREVIEW = {
     }
    ],
    "moral": "When thoughtful people disagree, be wary of anyone who says it's settled.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   }
  ]
 };
