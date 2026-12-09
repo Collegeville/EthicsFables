@@ -1389,6 +1389,874 @@ window.ETHICSFABLES_PREVIEW = {
     }
    ],
    "puzzleVersion": 1
+  },
+  {
+   "id": "ef-d-0014",
+   "serial": 14,
+   "date": "2026-12-27",
+   "difficulty": 7,
+   "capstone": true,
+   "level": "capstone",
+   "parts": [
+    {
+     "id": "ef-d-0014a",
+     "qid": "fai-001",
+     "kind": "choice",
+     "type": "fairness",
+     "style": "assumption-check",
+     "label": "Fairness and Bias",
+     "lead": "Common belief",
+     "prompt": "If a hiring model never sees applicants' race or gender, it can't be biased against them.",
+     "ask": "Which statement matches what the codes and standards say?",
+     "choices": [
+      "No. Bias can enter through the data and how the problem is set up, so leaving those fields out doesn't make a model fair.",
+      "No. Hiring models are always biased, so none should be used.",
+      "Yes. A model can't use what it never sees.",
+      "Yes, as long as the developers had no intent to discriminate."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The NIST AI Risk Management Framework says bias is broader than demographic balance and data representativeness, and that systemic bias can sit in datasets and in an organization's norms and practices. For example, details such as where someone lives or which school they attended can track race or gender closely, so a model can learn the same pattern without the field itself.",
+     "sources": [
+      {
+       "id": "nist-ai-rmf-2023",
+       "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+       "url": "https://doi.org/10.6028/NIST.AI.100-1"
+      }
+     ],
+     "moral": "Leaving a field out doesn't leave its pattern out.",
+     "review": "draft"
+    },
+    {
+     "id": "ef-d-0014b",
+     "qid": "pri-007",
+     "kind": "choice",
+     "type": "privacy",
+     "style": "assumption-check",
+     "label": "Privacy and Consent",
+     "lead": "Common belief",
+     "prompt": "Once names, addresses and phone numbers are removed, a dataset about people is anonymous.",
+     "ask": "Which statement matches what the codes and standards say?",
+     "choices": [
+      "Yes, as long as the data stays inside the company.",
+      "Yes. Without names, no one can be identified.",
+      "No. Data about people can never be shared in any form.",
+      "No. A few ordinary details, such as ZIP code, birth date and gender, can single people out when linked with other data."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Sweeney's study of U.S. Census data found that most people likely had a unique combination of 5-digit ZIP code, gender and date of birth, and showed how linking released health data to a purchased voter list could re-identify people. The NIST AI framework adds that AI can create new privacy risks by inferring who people are. Removing names is a start, not anonymity.",
+     "sources": [
+      {
+       "id": "sweeney-2000",
+       "citation": "Sweeney, L. \"Simple Demographics Often Identify People Uniquely.\" Carnegie Mellon University, Data Privacy Working Paper 3, Pittsburgh, 2000.",
+       "url": "https://dataprivacylab.org/projects/identifiability/paper1.pdf"
+      },
+      {
+       "id": "nist-ai-rmf-2023",
+       "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+       "url": "https://doi.org/10.6028/NIST.AI.100-1"
+      }
+     ],
+     "moral": "Removing the name doesn't remove the person.",
+     "review": "draft"
+    },
+    {
+     "id": "ef-d-0014c",
+     "qid": "acc-008",
+     "kind": "choice",
+     "type": "accountability",
+     "style": "assumption-check",
+     "label": "Accountability",
+     "lead": "Common belief",
+     "prompt": "In the NIST AI Risk Management Framework, the four functions are steps done once, in order, starting with measuring the model.",
+     "ask": "Which statement matches what the framework says?",
+     "choices": [
+      "Yes. Measure the model first, then decide on policies.",
+      "No. GOVERN, a culture of risk management, is cross-cutting and runs through the other three: MAP, MEASURE and MANAGE.",
+      "Yes. MANAGE comes first, then the others if problems appear.",
+      "No. The framework has only one function: testing."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The framework's core has four functions: GOVERN, MAP, MEASURE and MANAGE. GOVERN is designed to be cross-cutting, informing and infused throughout the other three. The framework says the functions are not a checklist or an ordered set of steps, though after GOVERN most users start with MAP, and the process should be iterative.",
+     "sources": [
+      {
+       "id": "nist-ai-rmf-2023",
+       "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+       "url": "https://doi.org/10.6028/NIST.AI.100-1"
+      }
+     ],
+     "moral": "Responsibility for AI starts with how an organization governs it, not with the test results.",
+     "review": "draft"
+    },
+    {
+     "id": "ef-d-0014d",
+     "qid": "tra-006",
+     "kind": "choice",
+     "type": "transparency",
+     "style": "assumption-check",
+     "label": "Transparency and Disclosure",
+     "lead": "Common belief",
+     "prompt": "An AI system that is transparent about how it works is also accurate and fair.",
+     "ask": "Which statement matches what the codes and standards say?",
+     "choices": [
+      "No. Transparent systems are usually less accurate.",
+      "Yes, if the documentation is long enough.",
+      "No. Transparency doesn't guarantee accuracy or fairness, though without it those are hard to check.",
+      "Yes. Transparency is the same as trustworthiness."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The NIST AI framework says a transparent system is not necessarily an accurate, privacy-enhanced, secure or fair one, but that it is difficult to tell whether an opaque system has those qualities. It also says accountability presupposes transparency.",
+     "sources": [
+      {
+       "id": "nist-ai-rmf-2023",
+       "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+       "url": "https://doi.org/10.6028/NIST.AI.100-1"
+      }
+     ],
+     "moral": "Transparency lets you check a system; it doesn't check it for you.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-d-0015",
+   "serial": 15,
+   "date": "2026-12-28",
+   "difficulty": 1,
+   "capstone": false,
+   "level": 1,
+   "parts": [
+    {
+     "id": "ef-d-0015a",
+     "qid": "aut-009",
+     "kind": "choice",
+     "type": "authorship",
+     "style": "scene",
+     "label": "Authorship and Credit",
+     "lead": "The situation",
+     "prompt": "You build a product using an open-source library. To keep the code tidy, a teammate suggests deleting the library's license notice and credits.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Delete them. Open-source code is free to use however you like.",
+      "Stop using all open-source code.",
+      "Keep the license and credits, and follow the license's terms.",
+      "Delete them, as long as the product is free."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The ACM Code of Ethics (principle 1.5) asks professionals to respect the work required to produce new ideas, inventions, creative works and computing artifacts, credit the creators, and honor copyrights, licenses and other ways of protecting authors' work.",
+     "sources": [
+      {
+       "id": "acm-code-2018",
+       "citation": "Association for Computing Machinery. \"ACM Code of Ethics and Professional Conduct.\" 2018.",
+       "url": "https://www.acm.org/code-of-ethics"
+      }
+     ],
+     "moral": "Free to use isn't free of credit.",
+     "review": "draft"
+    },
+    {
+     "id": "ef-d-0015b",
+     "qid": "wrk-001",
+     "kind": "choice",
+     "type": "work-and-people",
+     "style": "scene",
+     "label": "Work and People",
+     "lead": "The situation",
+     "prompt": "Two managers debate automating their call center. One says the AI system will cut wait times. The other agrees it will, but says the company owes something to the staff whose jobs will change.",
+     "ask": "Where do they actually disagree?",
+     "choices": [
+      "On whether the AI system will cut wait times.",
+      "On whether customers want shorter waits.",
+      "On what the company owes its workers, not on whether wait times will fall.",
+      "They don't disagree at all."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Both accept the same prediction; they differ on values. The OECD AI Principles put inclusive growth and well-being first among their principles, and recommend that governments build human capacity and prepare for labour market transition. Naming whether a dispute is about facts or values is the first step in settling it, or in disagreeing well.",
+     "sources": [
+      {
+       "id": "oecd-ai-2024",
+       "citation": "OECD. Recommendation of the Council on Artificial Intelligence (the OECD AI Principles), adopted May 2019, updated May 2024.",
+       "url": "https://oecd.ai/en/ai-principles"
+      }
+     ],
+     "moral": "Before you argue, find out whether you disagree on facts or on values.",
+     "review": "draft"
+    },
+    {
+     "id": "ef-d-0015c",
+     "qid": "int-015",
+     "kind": "choice",
+     "type": "research-integrity",
+     "style": "scene",
+     "label": "Research Integrity",
+     "lead": "The situation",
+     "prompt": "A team testing a new AI health app enrolls only patients at a free clinic, because they're easy to recruit. If it works, the app will be sold mainly to people with good insurance.",
+     "ask": "Which principle of research ethics does this most directly concern?",
+     "choices": [
+      "Beneficence: the app must work well.",
+      "Justice: the burdens of research and its benefits should be shared fairly.",
+      "Respect for persons: participants must be able to read the consent form.",
+      "None. Recruiting whoever is easiest is standard practice."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The Belmont Report names three principles: respect for persons, beneficence and justice. Justice asks who bears the burdens of research and who receives its benefits, and warns against selecting participants because they are easily available or in a compromised position when the benefits will go to others.",
+     "sources": [
+      {
+       "id": "belmont-1979",
+       "citation": "National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research. \"The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research.\" 1979.",
+       "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html"
+      }
+     ],
+     "moral": "Ask who carries the risk, and who gets the benefit.",
+     "review": "draft"
+    },
+    {
+     "id": "ef-d-0015d",
+     "qid": "fai-002",
+     "kind": "choice",
+     "type": "fairness",
+     "style": "scene",
+     "label": "Fairness and Bias",
+     "lead": "The situation",
+     "prompt": "A vendor says its face-matching system scored very well on a standard benchmark. You're asked to approve it for use across a large, diverse city.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Ask for a faster version before deciding.",
+      "Approve it if the vendor is well known.",
+      "Approve it. A strong overall benchmark score covers everyone.",
+      "Ask for results broken out by group, on test data like the people it will actually be used on."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The NIST framework says accuracy should be measured on test sets representative of expected use, and may include results broken out for different groups. The Gender Shades study found that commercial gender classifiers made the most errors on darker-skinned women and the fewest on lighter-skinned men, and that two common benchmarks were overwhelmingly lighter-skinned people. A good overall score can hide a group the system fails.",
+     "sources": [
+      {
+       "id": "nist-ai-rmf-2023",
+       "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+       "url": "https://doi.org/10.6028/NIST.AI.100-1"
+      },
+      {
+       "id": "gender-shades-2018",
+       "citation": "Buolamwini, J., and Gebru, T. \"Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification.\" Proceedings of the 1st Conference on Fairness, Accountability and Transparency, PMLR 81: 77-91, 2018.",
+       "url": "https://proceedings.mlr.press/v81/buolamwini18a.html"
+      }
+     ],
+     "moral": "An average can hide the people a system fails.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-d-0016",
+   "serial": 16,
+   "date": "2026-12-29",
+   "difficulty": 2,
+   "capstone": false,
+   "level": 2,
+   "parts": [
+    {
+     "id": "ef-d-0016a",
+     "qid": "pri-008",
+     "kind": "choice",
+     "type": "privacy",
+     "style": "scene",
+     "label": "Privacy and Consent",
+     "lead": "The situation",
+     "prompt": "Your team has a large set of customer support chats, collected to resolve complaints. A manager suggests using them to train a marketing model.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "First check whether that use fits why the chats were collected and what customers were told, and get approval before reusing them.",
+      "Delete the chats, since any reuse is forbidden.",
+      "Go ahead. The company already has the data.",
+      "Go ahead, as long as the model is only used internally."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The ACM Code of Ethics (principle 1.6, Respect privacy) asks computing professionals to use personal information only for legitimate ends, to collect only what is needed, and to be open about how data is used. Data gathered for one purpose isn't automatically fair game for another.",
+     "sources": [
+      {
+       "id": "acm-code-2018",
+       "citation": "Association for Computing Machinery. \"ACM Code of Ethics and Professional Conduct.\" 2018.",
+       "url": "https://www.acm.org/code-of-ethics"
+      }
+     ],
+     "moral": "Data collected for one purpose isn't a blank check for the next.",
+     "review": "draft"
+    },
+    {
+     "id": "ef-d-0016b",
+     "qid": "acc-009",
+     "kind": "choice",
+     "type": "accountability",
+     "style": "assumption-check",
+     "label": "Accountability",
+     "lead": "Common belief",
+     "prompt": "Once a vendor certifies an AI tool, the organization that uses it isn't responsible for what it does.",
+     "ask": "Which statement matches what the codes and standards say?",
+     "choices": [
+      "No. Only the users who type into the tool are responsible.",
+      "Yes. The vendor's certification transfers the responsibility.",
+      "No. Every organization that builds, buys or deploys AI shares responsibility for whether and how to use it.",
+      "Yes, unless the tool was free."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The NIST AI framework says it is the joint responsibility of all AI actors to decide whether AI is appropriate for a given context and how to use it responsibly. Its GOVERN function covers the full product lifecycle, including the use of third-party software and data. Buying a tool doesn't buy away the responsibility for using it.",
+     "sources": [
+      {
+       "id": "nist-ai-rmf-2023",
+       "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+       "url": "https://doi.org/10.6028/NIST.AI.100-1"
+      }
+     ],
+     "moral": "You can buy a tool, but not an excuse.",
+     "review": "draft"
+    },
+    {
+     "id": "ef-d-0016c",
+     "qid": "tra-007",
+     "kind": "choice",
+     "type": "transparency",
+     "style": "scene",
+     "label": "Transparency and Disclosure",
+     "lead": "The situation",
+     "prompt": "A company's customer service line now answers with an AI voice agent that sounds like a person. Callers aren't told they're talking to an AI.",
+     "ask": "Which of the OECD AI Principles does this most directly concern?",
+     "choices": [
+      "Inclusive growth, sustainable development and well-being.",
+      "Robustness, security and safety.",
+      "Transparency and explainability."
+     ],
+     "answer": 2,
+     "maxAttempts": 1,
+     "researchShows": "Transparency and explainability is one of the five OECD AI Principles. The NIST AI framework describes transparency as how much information about an AI system is available to people interacting with it, whether or not they are even aware that they are doing so. People can't weigh what they're told if they don't know who, or what, is telling them.",
+     "sources": [
+      {
+       "id": "oecd-ai-2024",
+       "citation": "OECD. Recommendation of the Council on Artificial Intelligence (the OECD AI Principles), adopted May 2019, updated May 2024.",
+       "url": "https://oecd.ai/en/ai-principles"
+      },
+      {
+       "id": "nist-ai-rmf-2023",
+       "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+       "url": "https://doi.org/10.6028/NIST.AI.100-1"
+      }
+     ],
+     "moral": "People deserve to know when they're talking to a machine.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-d-0017",
+   "serial": 17,
+   "date": "2026-12-30",
+   "difficulty": 3,
+   "capstone": false,
+   "level": 3,
+   "parts": [
+    {
+     "id": "ef-d-0017a",
+     "qid": "aut-010",
+     "kind": "choice",
+     "type": "authorship",
+     "style": "assumption-check",
+     "label": "Authorship and Credit",
+     "lead": "Common belief",
+     "prompt": "Anything that can be found online is free to use as training data for an AI system.",
+     "ask": "Which statement matches what the codes and standards say?",
+     "choices": [
+      "Yes. Public means free to use.",
+      "No. Training data may be protected by copyright, and its use should follow intellectual property law.",
+      "No. AI systems may never use data from the internet.",
+      "Yes, as long as the AI system is for research."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The NIST AI framework says training data may be subject to copyright and should follow applicable intellectual property laws. It also says keeping track of where training data came from supports both transparency and accountability.",
+     "sources": [
+      {
+       "id": "nist-ai-rmf-2023",
+       "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+       "url": "https://doi.org/10.6028/NIST.AI.100-1"
+      }
+     ],
+     "moral": "Findable isn't the same as yours to use.",
+     "review": "draft"
+    },
+    {
+     "id": "ef-d-0017b",
+     "qid": "wrk-002",
+     "kind": "choice",
+     "type": "work-and-people",
+     "style": "spot-the-flaw",
+     "label": "Work and People",
+     "lead": "The case",
+     "prompt": "A company plans to automate shift scheduling for its warehouse. To shape the system, the project team gathers input from managers and from customers who want faster deliveries.",
+     "ask": "Who is most clearly missing?",
+     "choices": [
+      "No one. Managers already speak for their staff.",
+      "The software vendor's sales team.",
+      "The warehouse workers whose schedules and jobs the system will change.",
+      "The company's competitors."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The ACM Code of Ethics opens by asking computing professionals to contribute to society and to human well-being, acknowledging that all people are stakeholders in computing. The NIST AI framework adds that views from a broad set of interested parties help identify risks and impacts. The people a system acts on are stakeholders, whether or not they asked for it.",
+     "sources": [
+      {
+       "id": "acm-code-2018",
+       "citation": "Association for Computing Machinery. \"ACM Code of Ethics and Professional Conduct.\" 2018.",
+       "url": "https://www.acm.org/code-of-ethics"
+      },
+      {
+       "id": "nist-ai-rmf-2023",
+       "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+       "url": "https://doi.org/10.6028/NIST.AI.100-1"
+      }
+     ],
+     "moral": "The people a system acts on belong in the room.",
+     "review": "draft"
+    },
+    {
+     "id": "ef-d-0017c",
+     "qid": "fai-003",
+     "kind": "choice",
+     "type": "fairness",
+     "style": "assumption-check",
+     "label": "Fairness and Bias",
+     "lead": "Common belief",
+     "prompt": "Once harmful bias in a system's predictions has been reduced, the system is fair.",
+     "ask": "Which statement matches what the codes and standards say?",
+     "choices": [
+      "Not necessarily. A system with balanced predictions can still shut some people out, such as people with disabilities or without good internet access.",
+      "No. Reducing bias never makes a system fairer.",
+      "Yes, once an outside auditor has signed off.",
+      "Yes. Fairness means balanced predictions across groups."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The NIST framework says systems in which harmful biases are mitigated are not necessarily fair. Its example: predictions that are somewhat balanced across demographic groups may still be inaccessible to people with disabilities or those affected by the digital divide, or may make existing disparities worse.",
+     "sources": [
+      {
+       "id": "nist-ai-rmf-2023",
+       "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+       "url": "https://doi.org/10.6028/NIST.AI.100-1"
+      }
+     ],
+     "moral": "Balanced numbers are a start, not the finish.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-d-0018",
+   "serial": 18,
+   "date": "2026-12-31",
+   "difficulty": 4,
+   "capstone": false,
+   "level": 4,
+   "parts": [
+    {
+     "id": "ef-d-0018a",
+     "qid": "pri-009",
+     "kind": "choice",
+     "type": "privacy",
+     "style": "spot-the-flaw",
+     "label": "Privacy and Consent",
+     "lead": "The case",
+     "prompt": "To save time, a team lead pastes a spreadsheet of coworkers' performance reviews into a public AI tool and asks for a summary of each person.",
+     "ask": "What is the main problem?",
+     "choices": [
+      "The team lead should have used a paid tool instead.",
+      "Confidential information about other people went to an outside service without their consent or the employer's permission.",
+      "The summary might be too short.",
+      "Nothing, as long as the summaries are accurate."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The ACM Code of Ethics (principle 1.7, Honor confidentiality) asks professionals to protect confidential information unless they have permission or a legal or ethical duty to disclose it. The NIST AI framework lists privacy values such as confidentiality and control among the things that should guide how AI is used. Pasting it into a tool is still disclosing it.",
+     "sources": [
+      {
+       "id": "acm-code-2018",
+       "citation": "Association for Computing Machinery. \"ACM Code of Ethics and Professional Conduct.\" 2018.",
+       "url": "https://www.acm.org/code-of-ethics"
+      },
+      {
+       "id": "nist-ai-rmf-2023",
+       "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+       "url": "https://doi.org/10.6028/NIST.AI.100-1"
+      }
+     ],
+     "moral": "Pasting it into a tool is sharing it.",
+     "review": "draft"
+    },
+    {
+     "id": "ef-d-0018b",
+     "qid": "acc-010",
+     "kind": "choice",
+     "type": "accountability",
+     "style": "spot-the-flaw",
+     "label": "Accountability",
+     "lead": "The case",
+     "prompt": "An AI system flags possible fraud in benefit claims. Flagged claims are paused automatically, and payments stop until the claim is cleared. The system did well on test data.",
+     "ask": "Which harm has the plan most clearly overlooked?",
+     "choices": [
+      "Test data is never useful.",
+      "People wrongly flagged lose payments, with no person reviewing the decision and no clear way to appeal.",
+      "The system might flag too few claims.",
+      "Nothing. Good test results mean the plan is safe."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The NIST AI framework says risk management should put minimizing potential negative impacts first, and may need human intervention where an AI system cannot detect or correct its own errors. It adds that transparency is often needed for actionable redress when outputs are wrong. Even a small error rate lands on real people.",
+     "sources": [
+      {
+       "id": "nist-ai-rmf-2023",
+       "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+       "url": "https://doi.org/10.6028/NIST.AI.100-1"
+      }
+     ],
+     "moral": "Ask what happens to the people the system gets wrong.",
+     "review": "draft"
+    },
+    {
+     "id": "ef-d-0018c",
+     "qid": "tra-008",
+     "kind": "choice",
+     "type": "transparency",
+     "style": "assumption-check",
+     "label": "Transparency and Disclosure",
+     "lead": "Common belief",
+     "prompt": "Being transparent about an AI system and explaining why it made a decision are the same thing.",
+     "ask": "Which statement matches what the codes and standards say?",
+     "choices": [
+      "Yes. Both just mean the system is open source.",
+      "Yes. Publishing the code explains every decision.",
+      "No. Transparency answers what happened; explainability, how a decision was made; interpretability, why, in the user's context."
+     ],
+     "answer": 2,
+     "maxAttempts": 1,
+     "researchShows": "The NIST AI framework treats transparency, explainability and interpretability as distinct characteristics that support each other. Transparency can answer \"what happened\" in the system, explainability \"how\" a decision was made, and interpretability \"why\" it was made and what it means to the user.",
+     "sources": [
+      {
+       "id": "nist-ai-rmf-2023",
+       "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+       "url": "https://doi.org/10.6028/NIST.AI.100-1"
+      }
+     ],
+     "moral": "Showing the parts isn't the same as explaining the decision.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-d-0019",
+   "serial": 19,
+   "date": "2027-01-01",
+   "difficulty": 5,
+   "capstone": false,
+   "level": 5,
+   "parts": [
+    {
+     "id": "ef-d-0019a",
+     "qid": "wrk-003",
+     "kind": "choice",
+     "type": "work-and-people",
+     "style": "assumption-check",
+     "label": "Work and People",
+     "lead": "Common belief",
+     "prompt": "The question of AI and jobs is settled: automation always destroys more jobs than it creates.",
+     "ask": "Which statement matches what the codes and standards say?",
+     "choices": [
+      "No. Effects differ by job and over time, informed people disagree, and international principles focus on preparing people for the transition.",
+      "Yes. Every study agrees that AI destroys jobs.",
+      "No. It is settled the other way: AI always creates more jobs than it destroys."
+     ],
+     "answer": 0,
+     "maxAttempts": 1,
+     "researchShows": "This is an open debate, so EthicsFables asks about the arguments, not the verdict. The OECD AI Principles don't predict an outcome; they recommend building human capacity and preparing for labour market transition, and put inclusive growth and well-being among their principles.",
+     "sources": [
+      {
+       "id": "oecd-ai-2024",
+       "citation": "OECD. Recommendation of the Council on Artificial Intelligence (the OECD AI Principles), adopted May 2019, updated May 2024.",
+       "url": "https://oecd.ai/en/ai-principles"
+      }
+     ],
+     "moral": "When thoughtful people disagree, be wary of anyone who says it's settled.",
+     "review": "draft"
+    },
+    {
+     "id": "ef-d-0019b",
+     "qid": "fai-004",
+     "kind": "choice",
+     "type": "fairness",
+     "style": "assumption-check",
+     "label": "Fairness and Bias",
+     "lead": "Common belief",
+     "prompt": "Bias in AI comes only from training data that doesn't represent everyone.",
+     "ask": "Which statement matches what the codes and standards say?",
+     "choices": [
+      "No. Bias can also be systemic, in an organization's practices and society, and human-cognitive, in how people interpret and use the system.",
+      "Yes. Fix the data and the bias is gone.",
+      "No. Bias comes only from the people who use AI, never from the data."
+     ],
+     "answer": 0,
+     "maxAttempts": 1,
+     "researchShows": "The NIST framework names three major categories of AI bias: systemic; computational and statistical; and human-cognitive. Systemic bias can be present in datasets, organizational norms and practices, and the broader society. Human-cognitive bias concerns how people perceive the system's output and fill in missing information. Unrepresentative samples are one source among several.",
+     "sources": [
+      {
+       "id": "nist-ai-rmf-2023",
+       "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+       "url": "https://doi.org/10.6028/NIST.AI.100-1"
+      }
+     ],
+     "moral": "Bias lives in data, in organizations, and in us.",
+     "review": "draft"
+    },
+    {
+     "id": "ef-d-0019c",
+     "qid": "pri-010",
+     "kind": "choice",
+     "type": "privacy",
+     "style": "assumption-check",
+     "label": "Privacy and Consent",
+     "lead": "Common belief",
+     "prompt": "If people sign up for a study, informed consent is taken care of.",
+     "ask": "Which statement matches what the codes and standards say?",
+     "choices": [
+      "Yes, if the form is long enough to cover everything.",
+      "Yes. Signing up shows they agreed.",
+      "No. Consent also needs the right information, real understanding of it, and a free choice without pressure.",
+      "No. Consent is only needed for medical studies."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The Belmont Report sets out informed consent as three elements: information (what people need to decide), comprehension (presented so they can understand it), and voluntariness (free of coercion and undue influence). A signature without understanding or a free choice isn't informed consent.",
+     "sources": [
+      {
+       "id": "belmont-1979",
+       "citation": "National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research. \"The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research.\" 1979.",
+       "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html"
+      }
+     ],
+     "moral": "Consent is understanding and free choice, not just a signature.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-d-0020",
+   "serial": 20,
+   "date": "2027-01-02",
+   "difficulty": 6,
+   "capstone": false,
+   "level": 6,
+   "parts": [
+    {
+     "id": "ef-d-0020a",
+     "qid": "acc-011",
+     "kind": "choice",
+     "type": "accountability",
+     "style": "assumption-check",
+     "label": "Accountability",
+     "lead": "Common belief",
+     "prompt": "If your software caused harm you never intended, you have no obligation to do anything about it.",
+     "ask": "Which statement matches what the codes and standards say?",
+     "choices": [
+      "Yes, as long as the software met its specification.",
+      "No. When harm is unintended, those responsible are still obliged to undo or reduce it as much as they can.",
+      "Yes. Only intended harm creates an obligation.",
+      "No. You must pay for any harm, whatever its cause."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The ACM Code of Ethics (principle 1.2, Avoid harm) recognizes that well-intended actions can lead to harm, and says that when harm is unintended, those responsible are obliged to undo or mitigate it as much as possible.",
+     "sources": [
+      {
+       "id": "acm-code-2018",
+       "citation": "Association for Computing Machinery. \"ACM Code of Ethics and Professional Conduct.\" 2018.",
+       "url": "https://www.acm.org/code-of-ethics"
+      }
+     ],
+     "moral": "Not meaning it doesn't mean not fixing it.",
+     "review": "draft"
+    },
+    {
+     "id": "ef-d-0020b",
+     "qid": "tra-009",
+     "kind": "choice",
+     "type": "transparency",
+     "style": "scene",
+     "label": "Transparency and Disclosure",
+     "lead": "The situation",
+     "prompt": "An applicant is turned down for a loan by an automated system and asks why. The lender says the model is proprietary and gives no reason at all.",
+     "ask": "What is the main problem with this answer?",
+     "choices": [
+      "None. A proprietary model never needs explaining.",
+      "The lender must publish the whole model.",
+      "The applicant should simply apply again.",
+      "Without some explanation, the applicant can't spot an error or seek a fix, even though the lender may protect proprietary details."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The NIST AI framework says transparency is often necessary for actionable redress when an AI system's outputs are incorrect or cause harm, and that it should be tailored to the role and knowledge of the person asking. It also says transparency efforts should consider the need to safeguard proprietary information: a reason can be given without publishing the model.",
+     "sources": [
+      {
+       "id": "nist-ai-rmf-2023",
+       "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+       "url": "https://doi.org/10.6028/NIST.AI.100-1"
+      }
+     ],
+     "moral": "A decision people can't question is a decision they can't correct.",
+     "review": "draft"
+    },
+    {
+     "id": "ef-d-0020c",
+     "qid": "fai-005",
+     "kind": "choice",
+     "type": "fairness",
+     "style": "spot-the-flaw",
+     "label": "Fairness and Bias",
+     "lead": "The case",
+     "prompt": "A city team plans an AI tool to rank which neighborhoods get road repairs first. The team is two engineers, a data scientist and someone from the budget office. They will train and test it on the last ten years of repair records.",
+     "ask": "Who or what is most clearly missing from this plan?",
+     "choices": [
+      "The residents who will be affected, and a check on whether past repair records reflect past unequal treatment.",
+      "Nothing. The team knows the city's roads well.",
+      "A faster computer to train the model.",
+      "More years of repair records."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The NIST framework says risk management should reflect diverse and multidisciplinary perspectives, potentially including views from outside the organization, to surface problems early. It also warns that systemic bias can sit in datasets and past practices. Records of where repairs were made show past decisions, not only past need.",
+     "sources": [
+      {
+       "id": "nist-ai-rmf-2023",
+       "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+       "url": "https://doi.org/10.6028/NIST.AI.100-1"
+      }
+     ],
+     "moral": "Ask who's affected, and whether the past you're learning from was fair.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-d-0021",
+   "serial": 21,
+   "date": "2027-01-03",
+   "difficulty": 7,
+   "capstone": true,
+   "level": "capstone",
+   "parts": [
+    {
+     "id": "ef-d-0021a",
+     "qid": "pri-011",
+     "kind": "choice",
+     "type": "privacy",
+     "style": "spot-the-flaw",
+     "label": "Privacy and Consent",
+     "lead": "The case",
+     "prompt": "A study of an AI study-planner app asks students to share their app usage. The team decides to also record each student's location all day, since it is easy to collect and might be interesting later.",
+     "ask": "What is the main flaw?",
+     "choices": [
+      "Nothing, if students agree to the app's terms.",
+      "It collects sensitive data the study doesn't need, adding risk to students without a matching benefit.",
+      "Location data is too large to store.",
+      "The study should also record students' messages."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The Belmont Report's principle of beneficence asks researchers to maximize possible benefits and minimize possible harms. The ACM Code of Ethics (1.6) asks professionals to collect only the personal information that is needed. Data that is easy to collect still carries risk for the people it describes.",
+     "sources": [
+      {
+       "id": "belmont-1979",
+       "citation": "National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research. \"The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research.\" 1979.",
+       "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html"
+      },
+      {
+       "id": "acm-code-2018",
+       "citation": "Association for Computing Machinery. \"ACM Code of Ethics and Professional Conduct.\" 2018.",
+       "url": "https://www.acm.org/code-of-ethics"
+      }
+     ],
+     "moral": "Collect what you need, not what you can.",
+     "review": "draft"
+    },
+    {
+     "id": "ef-d-0021b",
+     "qid": "fai-006",
+     "kind": "choice",
+     "type": "fairness",
+     "style": "assumption-check",
+     "label": "Fairness and Bias",
+     "lead": "Common belief",
+     "prompt": "Fairness has one standard definition, so an AI system either meets it or it doesn't.",
+     "ask": "Which statement matches what the codes and standards say?",
+     "choices": [
+      "No. Standards of fairness are hard to define, differ across cultures, and can shift with the application.",
+      "Yes. Fairness is a single number every system can be scored on.",
+      "No. Fairness is just opinion, so it can't be managed at all.",
+      "Yes. Fairness means treating everyone identically, in every case."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The NIST framework says standards of fairness can be complex and difficult to define because perceptions of fairness differ among cultures and may shift depending on the application. It says risk management improves by recognizing and considering these differences, not by giving up on fairness.",
+     "sources": [
+      {
+       "id": "nist-ai-rmf-2023",
+       "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+       "url": "https://doi.org/10.6028/NIST.AI.100-1"
+      }
+     ],
+     "moral": "Hard to define isn't the same as impossible to manage.",
+     "review": "draft"
+    },
+    {
+     "id": "ef-d-0021c",
+     "qid": "fai-007",
+     "kind": "choice",
+     "type": "fairness",
+     "style": "scene",
+     "label": "Fairness and Bias",
+     "lead": "The situation",
+     "prompt": "A loan model turns down applicants from some neighborhoods far more often than others. Its developers say it can't be biased, because no one designed it to discriminate.",
+     "ask": "What does this argument overlook?",
+     "choices": [
+      "Bias can occur without anyone intending it, so the pattern needs checking either way.",
+      "Loan decisions shouldn't use data at all.",
+      "Nothing. Without intent, there is no bias.",
+      "The developers should have used a bigger model."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The NIST framework says each of its three categories of AI bias can occur in the absence of prejudice, partiality or discriminatory intent. It also warns that AI can increase the speed and scale of biases and amplify harms. Good intentions don't settle whether the outcomes are fair.",
+     "sources": [
+      {
+       "id": "nist-ai-rmf-2023",
+       "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+       "url": "https://doi.org/10.6028/NIST.AI.100-1"
+      }
+     ],
+     "moral": "Judge a system by what it does, not what its builders meant.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
   }
  ],
  "unlimited": [
@@ -2787,6 +3655,916 @@ window.ETHICSFABLES_PREVIEW = {
    ],
    "moral": "Disclose what could change the substance.",
    "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-acc-008",
+   "serial": 41,
+   "concept": "accountability",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "acc-008",
+   "kind": "choice",
+   "type": "accountability",
+   "style": "assumption-check",
+   "label": "Accountability",
+   "lead": "Common belief",
+   "prompt": "In the NIST AI Risk Management Framework, the four functions are steps done once, in order, starting with measuring the model.",
+   "ask": "Which statement matches what the framework says?",
+   "choices": [
+    "Yes. Measure the model first, then decide on policies.",
+    "No. GOVERN, a culture of risk management, is cross-cutting and runs through the other three: MAP, MEASURE and MANAGE.",
+    "Yes. MANAGE comes first, then the others if problems appear.",
+    "No. The framework has only one function: testing."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The framework's core has four functions: GOVERN, MAP, MEASURE and MANAGE. GOVERN is designed to be cross-cutting, informing and infused throughout the other three. The framework says the functions are not a checklist or an ordered set of steps, though after GOVERN most users start with MAP, and the process should be iterative.",
+   "sources": [
+    {
+     "id": "nist-ai-rmf-2023",
+     "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+     "url": "https://doi.org/10.6028/NIST.AI.100-1"
+    }
+   ],
+   "moral": "Responsibility for AI starts with how an organization governs it, not with the test results.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-acc-009",
+   "serial": 42,
+   "concept": "accountability",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "acc-009",
+   "kind": "choice",
+   "type": "accountability",
+   "style": "assumption-check",
+   "label": "Accountability",
+   "lead": "Common belief",
+   "prompt": "Once a vendor certifies an AI tool, the organization that uses it isn't responsible for what it does.",
+   "ask": "Which statement matches what the codes and standards say?",
+   "choices": [
+    "No. Only the users who type into the tool are responsible.",
+    "Yes. The vendor's certification transfers the responsibility.",
+    "No. Every organization that builds, buys or deploys AI shares responsibility for whether and how to use it.",
+    "Yes, unless the tool was free."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The NIST AI framework says it is the joint responsibility of all AI actors to decide whether AI is appropriate for a given context and how to use it responsibly. Its GOVERN function covers the full product lifecycle, including the use of third-party software and data. Buying a tool doesn't buy away the responsibility for using it.",
+   "sources": [
+    {
+     "id": "nist-ai-rmf-2023",
+     "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+     "url": "https://doi.org/10.6028/NIST.AI.100-1"
+    }
+   ],
+   "moral": "You can buy a tool, but not an excuse.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-acc-010",
+   "serial": 43,
+   "concept": "accountability",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "acc-010",
+   "kind": "choice",
+   "type": "accountability",
+   "style": "spot-the-flaw",
+   "label": "Accountability",
+   "lead": "The case",
+   "prompt": "An AI system flags possible fraud in benefit claims. Flagged claims are paused automatically, and payments stop until the claim is cleared. The system did well on test data.",
+   "ask": "Which harm has the plan most clearly overlooked?",
+   "choices": [
+    "Test data is never useful.",
+    "People wrongly flagged lose payments, with no person reviewing the decision and no clear way to appeal.",
+    "The system might flag too few claims.",
+    "Nothing. Good test results mean the plan is safe."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The NIST AI framework says risk management should put minimizing potential negative impacts first, and may need human intervention where an AI system cannot detect or correct its own errors. It adds that transparency is often needed for actionable redress when outputs are wrong. Even a small error rate lands on real people.",
+   "sources": [
+    {
+     "id": "nist-ai-rmf-2023",
+     "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+     "url": "https://doi.org/10.6028/NIST.AI.100-1"
+    }
+   ],
+   "moral": "Ask what happens to the people the system gets wrong.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-acc-011",
+   "serial": 44,
+   "concept": "accountability",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "acc-011",
+   "kind": "choice",
+   "type": "accountability",
+   "style": "assumption-check",
+   "label": "Accountability",
+   "lead": "Common belief",
+   "prompt": "If your software caused harm you never intended, you have no obligation to do anything about it.",
+   "ask": "Which statement matches what the codes and standards say?",
+   "choices": [
+    "Yes, as long as the software met its specification.",
+    "No. When harm is unintended, those responsible are still obliged to undo or reduce it as much as they can.",
+    "Yes. Only intended harm creates an obligation.",
+    "No. You must pay for any harm, whatever its cause."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The ACM Code of Ethics (principle 1.2, Avoid harm) recognizes that well-intended actions can lead to harm, and says that when harm is unintended, those responsible are obliged to undo or mitigate it as much as possible.",
+   "sources": [
+    {
+     "id": "acm-code-2018",
+     "citation": "Association for Computing Machinery. \"ACM Code of Ethics and Professional Conduct.\" 2018.",
+     "url": "https://www.acm.org/code-of-ethics"
+    }
+   ],
+   "moral": "Not meaning it doesn't mean not fixing it.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-aut-009",
+   "serial": 45,
+   "concept": "authorship",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "aut-009",
+   "kind": "choice",
+   "type": "authorship",
+   "style": "scene",
+   "label": "Authorship and Credit",
+   "lead": "The situation",
+   "prompt": "You build a product using an open-source library. To keep the code tidy, a teammate suggests deleting the library's license notice and credits.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Delete them. Open-source code is free to use however you like.",
+    "Stop using all open-source code.",
+    "Keep the license and credits, and follow the license's terms.",
+    "Delete them, as long as the product is free."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The ACM Code of Ethics (principle 1.5) asks professionals to respect the work required to produce new ideas, inventions, creative works and computing artifacts, credit the creators, and honor copyrights, licenses and other ways of protecting authors' work.",
+   "sources": [
+    {
+     "id": "acm-code-2018",
+     "citation": "Association for Computing Machinery. \"ACM Code of Ethics and Professional Conduct.\" 2018.",
+     "url": "https://www.acm.org/code-of-ethics"
+    }
+   ],
+   "moral": "Free to use isn't free of credit.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-aut-010",
+   "serial": 46,
+   "concept": "authorship",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "aut-010",
+   "kind": "choice",
+   "type": "authorship",
+   "style": "assumption-check",
+   "label": "Authorship and Credit",
+   "lead": "Common belief",
+   "prompt": "Anything that can be found online is free to use as training data for an AI system.",
+   "ask": "Which statement matches what the codes and standards say?",
+   "choices": [
+    "Yes. Public means free to use.",
+    "No. Training data may be protected by copyright, and its use should follow intellectual property law.",
+    "No. AI systems may never use data from the internet.",
+    "Yes, as long as the AI system is for research."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The NIST AI framework says training data may be subject to copyright and should follow applicable intellectual property laws. It also says keeping track of where training data came from supports both transparency and accountability.",
+   "sources": [
+    {
+     "id": "nist-ai-rmf-2023",
+     "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+     "url": "https://doi.org/10.6028/NIST.AI.100-1"
+    }
+   ],
+   "moral": "Findable isn't the same as yours to use.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-fai-001",
+   "serial": 47,
+   "concept": "fairness",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "fai-001",
+   "kind": "choice",
+   "type": "fairness",
+   "style": "assumption-check",
+   "label": "Fairness and Bias",
+   "lead": "Common belief",
+   "prompt": "If a hiring model never sees applicants' race or gender, it can't be biased against them.",
+   "ask": "Which statement matches what the codes and standards say?",
+   "choices": [
+    "No. Bias can enter through the data and how the problem is set up, so leaving those fields out doesn't make a model fair.",
+    "No. Hiring models are always biased, so none should be used.",
+    "Yes. A model can't use what it never sees.",
+    "Yes, as long as the developers had no intent to discriminate."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The NIST AI Risk Management Framework says bias is broader than demographic balance and data representativeness, and that systemic bias can sit in datasets and in an organization's norms and practices. For example, details such as where someone lives or which school they attended can track race or gender closely, so a model can learn the same pattern without the field itself.",
+   "sources": [
+    {
+     "id": "nist-ai-rmf-2023",
+     "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+     "url": "https://doi.org/10.6028/NIST.AI.100-1"
+    }
+   ],
+   "moral": "Leaving a field out doesn't leave its pattern out.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-fai-002",
+   "serial": 48,
+   "concept": "fairness",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "fai-002",
+   "kind": "choice",
+   "type": "fairness",
+   "style": "scene",
+   "label": "Fairness and Bias",
+   "lead": "The situation",
+   "prompt": "A vendor says its face-matching system scored very well on a standard benchmark. You're asked to approve it for use across a large, diverse city.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Ask for a faster version before deciding.",
+    "Approve it if the vendor is well known.",
+    "Approve it. A strong overall benchmark score covers everyone.",
+    "Ask for results broken out by group, on test data like the people it will actually be used on."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The NIST framework says accuracy should be measured on test sets representative of expected use, and may include results broken out for different groups. The Gender Shades study found that commercial gender classifiers made the most errors on darker-skinned women and the fewest on lighter-skinned men, and that two common benchmarks were overwhelmingly lighter-skinned people. A good overall score can hide a group the system fails.",
+   "sources": [
+    {
+     "id": "nist-ai-rmf-2023",
+     "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+     "url": "https://doi.org/10.6028/NIST.AI.100-1"
+    },
+    {
+     "id": "gender-shades-2018",
+     "citation": "Buolamwini, J., and Gebru, T. \"Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification.\" Proceedings of the 1st Conference on Fairness, Accountability and Transparency, PMLR 81: 77-91, 2018.",
+     "url": "https://proceedings.mlr.press/v81/buolamwini18a.html"
+    }
+   ],
+   "moral": "An average can hide the people a system fails.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-fai-003",
+   "serial": 49,
+   "concept": "fairness",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "fai-003",
+   "kind": "choice",
+   "type": "fairness",
+   "style": "assumption-check",
+   "label": "Fairness and Bias",
+   "lead": "Common belief",
+   "prompt": "Once harmful bias in a system's predictions has been reduced, the system is fair.",
+   "ask": "Which statement matches what the codes and standards say?",
+   "choices": [
+    "Not necessarily. A system with balanced predictions can still shut some people out, such as people with disabilities or without good internet access.",
+    "No. Reducing bias never makes a system fairer.",
+    "Yes, once an outside auditor has signed off.",
+    "Yes. Fairness means balanced predictions across groups."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The NIST framework says systems in which harmful biases are mitigated are not necessarily fair. Its example: predictions that are somewhat balanced across demographic groups may still be inaccessible to people with disabilities or those affected by the digital divide, or may make existing disparities worse.",
+   "sources": [
+    {
+     "id": "nist-ai-rmf-2023",
+     "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+     "url": "https://doi.org/10.6028/NIST.AI.100-1"
+    }
+   ],
+   "moral": "Balanced numbers are a start, not the finish.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-fai-004",
+   "serial": 50,
+   "concept": "fairness",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "fai-004",
+   "kind": "choice",
+   "type": "fairness",
+   "style": "assumption-check",
+   "label": "Fairness and Bias",
+   "lead": "Common belief",
+   "prompt": "Bias in AI comes only from training data that doesn't represent everyone.",
+   "ask": "Which statement matches what the codes and standards say?",
+   "choices": [
+    "No. Bias can also be systemic, in an organization's practices and society, and human-cognitive, in how people interpret and use the system.",
+    "Yes. Fix the data and the bias is gone.",
+    "No. Bias comes only from the people who use AI, never from the data."
+   ],
+   "answer": 0,
+   "maxAttempts": 1,
+   "researchShows": "The NIST framework names three major categories of AI bias: systemic; computational and statistical; and human-cognitive. Systemic bias can be present in datasets, organizational norms and practices, and the broader society. Human-cognitive bias concerns how people perceive the system's output and fill in missing information. Unrepresentative samples are one source among several.",
+   "sources": [
+    {
+     "id": "nist-ai-rmf-2023",
+     "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+     "url": "https://doi.org/10.6028/NIST.AI.100-1"
+    }
+   ],
+   "moral": "Bias lives in data, in organizations, and in us.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-fai-005",
+   "serial": 51,
+   "concept": "fairness",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "fai-005",
+   "kind": "choice",
+   "type": "fairness",
+   "style": "spot-the-flaw",
+   "label": "Fairness and Bias",
+   "lead": "The case",
+   "prompt": "A city team plans an AI tool to rank which neighborhoods get road repairs first. The team is two engineers, a data scientist and someone from the budget office. They will train and test it on the last ten years of repair records.",
+   "ask": "Who or what is most clearly missing from this plan?",
+   "choices": [
+    "The residents who will be affected, and a check on whether past repair records reflect past unequal treatment.",
+    "Nothing. The team knows the city's roads well.",
+    "A faster computer to train the model.",
+    "More years of repair records."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The NIST framework says risk management should reflect diverse and multidisciplinary perspectives, potentially including views from outside the organization, to surface problems early. It also warns that systemic bias can sit in datasets and past practices. Records of where repairs were made show past decisions, not only past need.",
+   "sources": [
+    {
+     "id": "nist-ai-rmf-2023",
+     "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+     "url": "https://doi.org/10.6028/NIST.AI.100-1"
+    }
+   ],
+   "moral": "Ask who's affected, and whether the past you're learning from was fair.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-fai-006",
+   "serial": 52,
+   "concept": "fairness",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "fai-006",
+   "kind": "choice",
+   "type": "fairness",
+   "style": "assumption-check",
+   "label": "Fairness and Bias",
+   "lead": "Common belief",
+   "prompt": "Fairness has one standard definition, so an AI system either meets it or it doesn't.",
+   "ask": "Which statement matches what the codes and standards say?",
+   "choices": [
+    "No. Standards of fairness are hard to define, differ across cultures, and can shift with the application.",
+    "Yes. Fairness is a single number every system can be scored on.",
+    "No. Fairness is just opinion, so it can't be managed at all.",
+    "Yes. Fairness means treating everyone identically, in every case."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The NIST framework says standards of fairness can be complex and difficult to define because perceptions of fairness differ among cultures and may shift depending on the application. It says risk management improves by recognizing and considering these differences, not by giving up on fairness.",
+   "sources": [
+    {
+     "id": "nist-ai-rmf-2023",
+     "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+     "url": "https://doi.org/10.6028/NIST.AI.100-1"
+    }
+   ],
+   "moral": "Hard to define isn't the same as impossible to manage.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-fai-007",
+   "serial": 53,
+   "concept": "fairness",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "fai-007",
+   "kind": "choice",
+   "type": "fairness",
+   "style": "scene",
+   "label": "Fairness and Bias",
+   "lead": "The situation",
+   "prompt": "A loan model turns down applicants from some neighborhoods far more often than others. Its developers say it can't be biased, because no one designed it to discriminate.",
+   "ask": "What does this argument overlook?",
+   "choices": [
+    "Bias can occur without anyone intending it, so the pattern needs checking either way.",
+    "Loan decisions shouldn't use data at all.",
+    "Nothing. Without intent, there is no bias.",
+    "The developers should have used a bigger model."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The NIST framework says each of its three categories of AI bias can occur in the absence of prejudice, partiality or discriminatory intent. It also warns that AI can increase the speed and scale of biases and amplify harms. Good intentions don't settle whether the outcomes are fair.",
+   "sources": [
+    {
+     "id": "nist-ai-rmf-2023",
+     "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+     "url": "https://doi.org/10.6028/NIST.AI.100-1"
+    }
+   ],
+   "moral": "Judge a system by what it does, not what its builders meant.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-int-015",
+   "serial": 54,
+   "concept": "research-integrity",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "int-015",
+   "kind": "choice",
+   "type": "research-integrity",
+   "style": "scene",
+   "label": "Research Integrity",
+   "lead": "The situation",
+   "prompt": "A team testing a new AI health app enrolls only patients at a free clinic, because they're easy to recruit. If it works, the app will be sold mainly to people with good insurance.",
+   "ask": "Which principle of research ethics does this most directly concern?",
+   "choices": [
+    "Beneficence: the app must work well.",
+    "Justice: the burdens of research and its benefits should be shared fairly.",
+    "Respect for persons: participants must be able to read the consent form.",
+    "None. Recruiting whoever is easiest is standard practice."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The Belmont Report names three principles: respect for persons, beneficence and justice. Justice asks who bears the burdens of research and who receives its benefits, and warns against selecting participants because they are easily available or in a compromised position when the benefits will go to others.",
+   "sources": [
+    {
+     "id": "belmont-1979",
+     "citation": "National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research. \"The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research.\" 1979.",
+     "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html"
+    }
+   ],
+   "moral": "Ask who carries the risk, and who gets the benefit.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-pri-007",
+   "serial": 55,
+   "concept": "privacy",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "pri-007",
+   "kind": "choice",
+   "type": "privacy",
+   "style": "assumption-check",
+   "label": "Privacy and Consent",
+   "lead": "Common belief",
+   "prompt": "Once names, addresses and phone numbers are removed, a dataset about people is anonymous.",
+   "ask": "Which statement matches what the codes and standards say?",
+   "choices": [
+    "Yes, as long as the data stays inside the company.",
+    "Yes. Without names, no one can be identified.",
+    "No. Data about people can never be shared in any form.",
+    "No. A few ordinary details, such as ZIP code, birth date and gender, can single people out when linked with other data."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Sweeney's study of U.S. Census data found that most people likely had a unique combination of 5-digit ZIP code, gender and date of birth, and showed how linking released health data to a purchased voter list could re-identify people. The NIST AI framework adds that AI can create new privacy risks by inferring who people are. Removing names is a start, not anonymity.",
+   "sources": [
+    {
+     "id": "sweeney-2000",
+     "citation": "Sweeney, L. \"Simple Demographics Often Identify People Uniquely.\" Carnegie Mellon University, Data Privacy Working Paper 3, Pittsburgh, 2000.",
+     "url": "https://dataprivacylab.org/projects/identifiability/paper1.pdf"
+    },
+    {
+     "id": "nist-ai-rmf-2023",
+     "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+     "url": "https://doi.org/10.6028/NIST.AI.100-1"
+    }
+   ],
+   "moral": "Removing the name doesn't remove the person.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-pri-008",
+   "serial": 56,
+   "concept": "privacy",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "pri-008",
+   "kind": "choice",
+   "type": "privacy",
+   "style": "scene",
+   "label": "Privacy and Consent",
+   "lead": "The situation",
+   "prompt": "Your team has a large set of customer support chats, collected to resolve complaints. A manager suggests using them to train a marketing model.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "First check whether that use fits why the chats were collected and what customers were told, and get approval before reusing them.",
+    "Delete the chats, since any reuse is forbidden.",
+    "Go ahead. The company already has the data.",
+    "Go ahead, as long as the model is only used internally."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The ACM Code of Ethics (principle 1.6, Respect privacy) asks computing professionals to use personal information only for legitimate ends, to collect only what is needed, and to be open about how data is used. Data gathered for one purpose isn't automatically fair game for another.",
+   "sources": [
+    {
+     "id": "acm-code-2018",
+     "citation": "Association for Computing Machinery. \"ACM Code of Ethics and Professional Conduct.\" 2018.",
+     "url": "https://www.acm.org/code-of-ethics"
+    }
+   ],
+   "moral": "Data collected for one purpose isn't a blank check for the next.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-pri-009",
+   "serial": 57,
+   "concept": "privacy",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "pri-009",
+   "kind": "choice",
+   "type": "privacy",
+   "style": "spot-the-flaw",
+   "label": "Privacy and Consent",
+   "lead": "The case",
+   "prompt": "To save time, a team lead pastes a spreadsheet of coworkers' performance reviews into a public AI tool and asks for a summary of each person.",
+   "ask": "What is the main problem?",
+   "choices": [
+    "The team lead should have used a paid tool instead.",
+    "Confidential information about other people went to an outside service without their consent or the employer's permission.",
+    "The summary might be too short.",
+    "Nothing, as long as the summaries are accurate."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The ACM Code of Ethics (principle 1.7, Honor confidentiality) asks professionals to protect confidential information unless they have permission or a legal or ethical duty to disclose it. The NIST AI framework lists privacy values such as confidentiality and control among the things that should guide how AI is used. Pasting it into a tool is still disclosing it.",
+   "sources": [
+    {
+     "id": "acm-code-2018",
+     "citation": "Association for Computing Machinery. \"ACM Code of Ethics and Professional Conduct.\" 2018.",
+     "url": "https://www.acm.org/code-of-ethics"
+    },
+    {
+     "id": "nist-ai-rmf-2023",
+     "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+     "url": "https://doi.org/10.6028/NIST.AI.100-1"
+    }
+   ],
+   "moral": "Pasting it into a tool is sharing it.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-pri-010",
+   "serial": 58,
+   "concept": "privacy",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "pri-010",
+   "kind": "choice",
+   "type": "privacy",
+   "style": "assumption-check",
+   "label": "Privacy and Consent",
+   "lead": "Common belief",
+   "prompt": "If people sign up for a study, informed consent is taken care of.",
+   "ask": "Which statement matches what the codes and standards say?",
+   "choices": [
+    "Yes, if the form is long enough to cover everything.",
+    "Yes. Signing up shows they agreed.",
+    "No. Consent also needs the right information, real understanding of it, and a free choice without pressure.",
+    "No. Consent is only needed for medical studies."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The Belmont Report sets out informed consent as three elements: information (what people need to decide), comprehension (presented so they can understand it), and voluntariness (free of coercion and undue influence). A signature without understanding or a free choice isn't informed consent.",
+   "sources": [
+    {
+     "id": "belmont-1979",
+     "citation": "National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research. \"The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research.\" 1979.",
+     "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html"
+    }
+   ],
+   "moral": "Consent is understanding and free choice, not just a signature.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-pri-011",
+   "serial": 59,
+   "concept": "privacy",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "pri-011",
+   "kind": "choice",
+   "type": "privacy",
+   "style": "spot-the-flaw",
+   "label": "Privacy and Consent",
+   "lead": "The case",
+   "prompt": "A study of an AI study-planner app asks students to share their app usage. The team decides to also record each student's location all day, since it is easy to collect and might be interesting later.",
+   "ask": "What is the main flaw?",
+   "choices": [
+    "Nothing, if students agree to the app's terms.",
+    "It collects sensitive data the study doesn't need, adding risk to students without a matching benefit.",
+    "Location data is too large to store.",
+    "The study should also record students' messages."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The Belmont Report's principle of beneficence asks researchers to maximize possible benefits and minimize possible harms. The ACM Code of Ethics (1.6) asks professionals to collect only the personal information that is needed. Data that is easy to collect still carries risk for the people it describes.",
+   "sources": [
+    {
+     "id": "belmont-1979",
+     "citation": "National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research. \"The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research.\" 1979.",
+     "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html"
+    },
+    {
+     "id": "acm-code-2018",
+     "citation": "Association for Computing Machinery. \"ACM Code of Ethics and Professional Conduct.\" 2018.",
+     "url": "https://www.acm.org/code-of-ethics"
+    }
+   ],
+   "moral": "Collect what you need, not what you can.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-tra-006",
+   "serial": 60,
+   "concept": "transparency",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "tra-006",
+   "kind": "choice",
+   "type": "transparency",
+   "style": "assumption-check",
+   "label": "Transparency and Disclosure",
+   "lead": "Common belief",
+   "prompt": "An AI system that is transparent about how it works is also accurate and fair.",
+   "ask": "Which statement matches what the codes and standards say?",
+   "choices": [
+    "No. Transparent systems are usually less accurate.",
+    "Yes, if the documentation is long enough.",
+    "No. Transparency doesn't guarantee accuracy or fairness, though without it those are hard to check.",
+    "Yes. Transparency is the same as trustworthiness."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The NIST AI framework says a transparent system is not necessarily an accurate, privacy-enhanced, secure or fair one, but that it is difficult to tell whether an opaque system has those qualities. It also says accountability presupposes transparency.",
+   "sources": [
+    {
+     "id": "nist-ai-rmf-2023",
+     "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+     "url": "https://doi.org/10.6028/NIST.AI.100-1"
+    }
+   ],
+   "moral": "Transparency lets you check a system; it doesn't check it for you.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-tra-007",
+   "serial": 61,
+   "concept": "transparency",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "tra-007",
+   "kind": "choice",
+   "type": "transparency",
+   "style": "scene",
+   "label": "Transparency and Disclosure",
+   "lead": "The situation",
+   "prompt": "A company's customer service line now answers with an AI voice agent that sounds like a person. Callers aren't told they're talking to an AI.",
+   "ask": "Which of the OECD AI Principles does this most directly concern?",
+   "choices": [
+    "Inclusive growth, sustainable development and well-being.",
+    "Robustness, security and safety.",
+    "Transparency and explainability."
+   ],
+   "answer": 2,
+   "maxAttempts": 1,
+   "researchShows": "Transparency and explainability is one of the five OECD AI Principles. The NIST AI framework describes transparency as how much information about an AI system is available to people interacting with it, whether or not they are even aware that they are doing so. People can't weigh what they're told if they don't know who, or what, is telling them.",
+   "sources": [
+    {
+     "id": "oecd-ai-2024",
+     "citation": "OECD. Recommendation of the Council on Artificial Intelligence (the OECD AI Principles), adopted May 2019, updated May 2024.",
+     "url": "https://oecd.ai/en/ai-principles"
+    },
+    {
+     "id": "nist-ai-rmf-2023",
+     "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+     "url": "https://doi.org/10.6028/NIST.AI.100-1"
+    }
+   ],
+   "moral": "People deserve to know when they're talking to a machine.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-tra-008",
+   "serial": 62,
+   "concept": "transparency",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "tra-008",
+   "kind": "choice",
+   "type": "transparency",
+   "style": "assumption-check",
+   "label": "Transparency and Disclosure",
+   "lead": "Common belief",
+   "prompt": "Being transparent about an AI system and explaining why it made a decision are the same thing.",
+   "ask": "Which statement matches what the codes and standards say?",
+   "choices": [
+    "Yes. Both just mean the system is open source.",
+    "Yes. Publishing the code explains every decision.",
+    "No. Transparency answers what happened; explainability, how a decision was made; interpretability, why, in the user's context."
+   ],
+   "answer": 2,
+   "maxAttempts": 1,
+   "researchShows": "The NIST AI framework treats transparency, explainability and interpretability as distinct characteristics that support each other. Transparency can answer \"what happened\" in the system, explainability \"how\" a decision was made, and interpretability \"why\" it was made and what it means to the user.",
+   "sources": [
+    {
+     "id": "nist-ai-rmf-2023",
+     "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+     "url": "https://doi.org/10.6028/NIST.AI.100-1"
+    }
+   ],
+   "moral": "Showing the parts isn't the same as explaining the decision.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-tra-009",
+   "serial": 63,
+   "concept": "transparency",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "tra-009",
+   "kind": "choice",
+   "type": "transparency",
+   "style": "scene",
+   "label": "Transparency and Disclosure",
+   "lead": "The situation",
+   "prompt": "An applicant is turned down for a loan by an automated system and asks why. The lender says the model is proprietary and gives no reason at all.",
+   "ask": "What is the main problem with this answer?",
+   "choices": [
+    "None. A proprietary model never needs explaining.",
+    "The lender must publish the whole model.",
+    "The applicant should simply apply again.",
+    "Without some explanation, the applicant can't spot an error or seek a fix, even though the lender may protect proprietary details."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The NIST AI framework says transparency is often necessary for actionable redress when an AI system's outputs are incorrect or cause harm, and that it should be tailored to the role and knowledge of the person asking. It also says transparency efforts should consider the need to safeguard proprietary information: a reason can be given without publishing the model.",
+   "sources": [
+    {
+     "id": "nist-ai-rmf-2023",
+     "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+     "url": "https://doi.org/10.6028/NIST.AI.100-1"
+    }
+   ],
+   "moral": "A decision people can't question is a decision they can't correct.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-wrk-001",
+   "serial": 64,
+   "concept": "work-and-people",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "wrk-001",
+   "kind": "choice",
+   "type": "work-and-people",
+   "style": "scene",
+   "label": "Work and People",
+   "lead": "The situation",
+   "prompt": "Two managers debate automating their call center. One says the AI system will cut wait times. The other agrees it will, but says the company owes something to the staff whose jobs will change.",
+   "ask": "Where do they actually disagree?",
+   "choices": [
+    "On whether the AI system will cut wait times.",
+    "On whether customers want shorter waits.",
+    "On what the company owes its workers, not on whether wait times will fall.",
+    "They don't disagree at all."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Both accept the same prediction; they differ on values. The OECD AI Principles put inclusive growth and well-being first among their principles, and recommend that governments build human capacity and prepare for labour market transition. Naming whether a dispute is about facts or values is the first step in settling it, or in disagreeing well.",
+   "sources": [
+    {
+     "id": "oecd-ai-2024",
+     "citation": "OECD. Recommendation of the Council on Artificial Intelligence (the OECD AI Principles), adopted May 2019, updated May 2024.",
+     "url": "https://oecd.ai/en/ai-principles"
+    }
+   ],
+   "moral": "Before you argue, find out whether you disagree on facts or on values.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-wrk-002",
+   "serial": 65,
+   "concept": "work-and-people",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "wrk-002",
+   "kind": "choice",
+   "type": "work-and-people",
+   "style": "spot-the-flaw",
+   "label": "Work and People",
+   "lead": "The case",
+   "prompt": "A company plans to automate shift scheduling for its warehouse. To shape the system, the project team gathers input from managers and from customers who want faster deliveries.",
+   "ask": "Who is most clearly missing?",
+   "choices": [
+    "No one. Managers already speak for their staff.",
+    "The software vendor's sales team.",
+    "The warehouse workers whose schedules and jobs the system will change.",
+    "The company's competitors."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The ACM Code of Ethics opens by asking computing professionals to contribute to society and to human well-being, acknowledging that all people are stakeholders in computing. The NIST AI framework adds that views from a broad set of interested parties help identify risks and impacts. The people a system acts on are stakeholders, whether or not they asked for it.",
+   "sources": [
+    {
+     "id": "acm-code-2018",
+     "citation": "Association for Computing Machinery. \"ACM Code of Ethics and Professional Conduct.\" 2018.",
+     "url": "https://www.acm.org/code-of-ethics"
+    },
+    {
+     "id": "nist-ai-rmf-2023",
+     "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+     "url": "https://doi.org/10.6028/NIST.AI.100-1"
+    }
+   ],
+   "moral": "The people a system acts on belong in the room.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-wrk-003",
+   "serial": 66,
+   "concept": "work-and-people",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "wrk-003",
+   "kind": "choice",
+   "type": "work-and-people",
+   "style": "assumption-check",
+   "label": "Work and People",
+   "lead": "Common belief",
+   "prompt": "The question of AI and jobs is settled: automation always destroys more jobs than it creates.",
+   "ask": "Which statement matches what the codes and standards say?",
+   "choices": [
+    "No. Effects differ by job and over time, informed people disagree, and international principles focus on preparing people for the transition.",
+    "Yes. Every study agrees that AI destroys jobs.",
+    "No. It is settled the other way: AI always creates more jobs than it destroys."
+   ],
+   "answer": 0,
+   "maxAttempts": 1,
+   "researchShows": "This is an open debate, so EthicsFables asks about the arguments, not the verdict. The OECD AI Principles don't predict an outcome; they recommend building human capacity and preparing for labour market transition, and put inclusive growth and well-being among their principles.",
+   "sources": [
+    {
+     "id": "oecd-ai-2024",
+     "citation": "OECD. Recommendation of the Council on Artificial Intelligence (the OECD AI Principles), adopted May 2019, updated May 2024.",
+     "url": "https://oecd.ai/en/ai-principles"
+    }
+   ],
+   "moral": "When thoughtful people disagree, be wary of anyone who says it's settled.",
+   "review": "draft",
    "puzzleVersion": 1
   }
  ]

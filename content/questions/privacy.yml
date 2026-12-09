@@ -136,3 +136,112 @@
   moral: Ask what the data were collected for before asking them something new.
   review: reviewed
   reviewed_by: MAH
+
+- id: pri-007
+  type: privacy
+  style: assumption-check
+  prompt: "Once names, addresses and phone numbers are removed, a dataset about people is anonymous."
+  choices:
+    - text: "No. A few ordinary details, such as ZIP code, birth date and gender, can single people out when linked with other data."
+      best: true
+    - text: "Yes. Without names, no one can be identified."
+    - text: "Yes, as long as the data stays inside the company."
+    - text: "No. Data about people can never be shared in any form."
+  research_shows: >
+    Sweeney's study of U.S. Census data found that most people likely had a unique combination of
+    5-digit ZIP code, gender and date of birth, and showed how linking released health data to a
+    purchased voter list could re-identify people. The NIST AI framework adds that AI can create
+    new privacy risks by inferring who people are. Removing names is a start, not anonymity.
+  sources: [sweeney-2000, nist-ai-rmf-2023]
+  moral: Removing the name doesn't remove the person.
+  review: draft
+  reviewed_by: ""
+
+- id: pri-008
+  type: privacy
+  style: scene
+  prompt: >
+    Your team has a large set of customer support chats, collected to resolve complaints. A
+    manager suggests using them to train a marketing model.
+  choices:
+    - text: "First check whether that use fits why the chats were collected and what customers were told, and get approval before reusing them."
+      best: true
+    - text: "Go ahead. The company already has the data."
+    - text: "Go ahead, as long as the model is only used internally."
+    - text: "Delete the chats, since any reuse is forbidden."
+  research_shows: >
+    The ACM Code of Ethics (principle 1.6, Respect privacy) asks computing professionals to use
+    personal information only for legitimate ends, to collect only what is needed, and to be
+    open about how data is used. Data gathered for one purpose isn't automatically fair game for
+    another.
+  sources: [acm-code-2018]
+  moral: Data collected for one purpose isn't a blank check for the next.
+  review: draft
+  reviewed_by: ""
+
+- id: pri-009
+  type: privacy
+  style: spot-the-flaw
+  prompt: >
+    To save time, a team lead pastes a spreadsheet of coworkers' performance reviews into a
+    public AI tool and asks for a summary of each person.
+  ask: What is the main problem?
+  choices:
+    - text: "Confidential information about other people went to an outside service without their consent or the employer's permission."
+      best: true
+    - text: "The summary might be too short."
+    - text: "Nothing, as long as the summaries are accurate."
+    - text: "The team lead should have used a paid tool instead."
+  research_shows: >
+    The ACM Code of Ethics (principle 1.7, Honor confidentiality) asks professionals to protect
+    confidential information unless they have permission or a legal or ethical duty to disclose
+    it. The NIST AI framework lists privacy values such as confidentiality and control among
+    the things that should guide how AI is used. Pasting it into a tool is still disclosing it.
+  sources: [acm-code-2018, nist-ai-rmf-2023]
+  moral: Pasting it into a tool is sharing it.
+  review: draft
+  reviewed_by: ""
+
+- id: pri-010
+  type: privacy
+  style: assumption-check
+  prompt: "If people sign up for a study, informed consent is taken care of."
+  choices:
+    - text: "No. Consent also needs the right information, real understanding of it, and a free choice without pressure."
+      best: true
+    - text: "Yes. Signing up shows they agreed."
+    - text: "Yes, if the form is long enough to cover everything."
+    - text: "No. Consent is only needed for medical studies."
+  research_shows: >
+    The Belmont Report sets out informed consent as three elements: information (what people need
+    to decide), comprehension (presented so they can understand it), and voluntariness (free of
+    coercion and undue influence). A signature without understanding or a free choice isn't
+    informed consent.
+  sources: [belmont-1979]
+  moral: Consent is understanding and free choice, not just a signature.
+  review: draft
+  reviewed_by: ""
+
+- id: pri-011
+  type: privacy
+  style: spot-the-flaw
+  prompt: >
+    A study of an AI study-planner app asks students to share their app usage. The team decides
+    to also record each student's location all day, since it is easy to collect and might be
+    interesting later.
+  ask: What is the main flaw?
+  choices:
+    - text: "It collects sensitive data the study doesn't need, adding risk to students without a matching benefit."
+      best: true
+    - text: "Location data is too large to store."
+    - text: "Nothing, if students agree to the app's terms."
+    - text: "The study should also record students' messages."
+  research_shows: >
+    The Belmont Report's principle of beneficence asks researchers to maximize possible benefits
+    and minimize possible harms. The ACM Code of Ethics (1.6) asks professionals to collect only
+    the personal information that is needed. Data that is easy to collect still carries risk for
+    the people it describes.
+  sources: [belmont-1979, acm-code-2018]
+  moral: Collect what you need, not what you can.
+  review: draft
+  reviewed_by: ""

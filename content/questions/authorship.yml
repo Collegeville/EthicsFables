@@ -173,3 +173,43 @@
   review: reviewed
   reviewed_by: MAH
 
+
+- id: aut-009
+  type: authorship
+  style: scene
+  prompt: >
+    You build a product using an open-source library. To keep the code tidy, a teammate suggests
+    deleting the library's license notice and credits.
+  choices:
+    - text: "Keep the license and credits, and follow the license's terms."
+      best: true
+    - text: "Delete them. Open-source code is free to use however you like."
+    - text: "Delete them, as long as the product is free."
+    - text: "Stop using all open-source code."
+  research_shows: >
+    The ACM Code of Ethics (principle 1.5) asks professionals to respect the work required to
+    produce new ideas, inventions, creative works and computing artifacts, credit the creators,
+    and honor copyrights, licenses and other ways of protecting authors' work.
+  sources: [acm-code-2018]
+  moral: Free to use isn't free of credit.
+  review: draft
+  reviewed_by: ""
+
+- id: aut-010
+  type: authorship
+  style: assumption-check
+  prompt: "Anything that can be found online is free to use as training data for an AI system."
+  choices:
+    - text: "No. Training data may be protected by copyright, and its use should follow intellectual property law."
+      best: true
+    - text: "Yes. Public means free to use."
+    - text: "Yes, as long as the AI system is for research."
+    - text: "No. AI systems may never use data from the internet."
+  research_shows: >
+    The NIST AI framework says training data may be subject to copyright and should follow
+    applicable intellectual property laws. It also says keeping track of where training data
+    came from supports both transparency and accountability.
+  sources: [nist-ai-rmf-2023]
+  moral: Findable isn't the same as yours to use.
+  review: draft
+  reviewed_by: ""

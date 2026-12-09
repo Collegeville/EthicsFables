@@ -302,3 +302,26 @@
   moral: Disclose the interest; let the work stand next to it.
   review: reviewed
   reviewed_by: MAH
+
+- id: int-015
+  type: research-integrity
+  style: scene
+  prompt: >
+    A team testing a new AI health app enrolls only patients at a free clinic, because they're
+    easy to recruit. If it works, the app will be sold mainly to people with good insurance.
+  ask: Which principle of research ethics does this most directly concern?
+  choices:
+    - text: "Justice: the burdens of research and its benefits should be shared fairly."
+      best: true
+    - text: "Respect for persons: participants must be able to read the consent form."
+    - text: "Beneficence: the app must work well."
+    - text: "None. Recruiting whoever is easiest is standard practice."
+  research_shows: >
+    The Belmont Report names three principles: respect for persons, beneficence and justice.
+    Justice asks who bears the burdens of research and who receives its benefits, and warns
+    against selecting participants because they are easily available or in a compromised
+    position when the benefits will go to others.
+  sources: [belmont-1979]
+  moral: Ask who carries the risk, and who gets the benefit.
+  review: draft
+  reviewed_by: ""

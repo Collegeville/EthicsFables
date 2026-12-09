@@ -114,3 +114,86 @@
   moral: "Disclose what could change the substance."
   review: reviewed
   reviewed_by: MAH
+
+- id: tra-006
+  type: transparency
+  style: assumption-check
+  prompt: "An AI system that is transparent about how it works is also accurate and fair."
+  choices:
+    - text: "No. Transparency doesn't guarantee accuracy or fairness, though without it those are hard to check."
+      best: true
+    - text: "Yes. Transparency is the same as trustworthiness."
+    - text: "Yes, if the documentation is long enough."
+    - text: "No. Transparent systems are usually less accurate."
+  research_shows: >
+    The NIST AI framework says a transparent system is not necessarily an accurate,
+    privacy-enhanced, secure or fair one, but that it is difficult to tell whether an opaque
+    system has those qualities. It also says accountability presupposes transparency.
+  sources: [nist-ai-rmf-2023]
+  moral: Transparency lets you check a system; it doesn't check it for you.
+  review: draft
+  reviewed_by: ""
+
+- id: tra-007
+  type: transparency
+  style: scene
+  prompt: >
+    A company's customer service line now answers with an AI voice agent that sounds like a
+    person. Callers aren't told they're talking to an AI.
+  ask: Which of the OECD AI Principles does this most directly concern?
+  choices:
+    - text: "Transparency and explainability."
+      best: true
+    - text: "Robustness, security and safety."
+    - text: "Inclusive growth, sustainable development and well-being."
+  research_shows: >
+    Transparency and explainability is one of the five OECD AI Principles. The NIST AI framework
+    describes transparency as how much information about an AI system is available to people
+    interacting with it, whether or not they are even aware that they are doing so. People can't
+    weigh what they're told if they don't know who, or what, is telling them.
+  sources: [oecd-ai-2024, nist-ai-rmf-2023]
+  moral: People deserve to know when they're talking to a machine.
+  review: draft
+  reviewed_by: ""
+
+- id: tra-008
+  type: transparency
+  style: assumption-check
+  prompt: "Being transparent about an AI system and explaining why it made a decision are the same thing."
+  choices:
+    - text: "No. Transparency answers what happened; explainability, how a decision was made; interpretability, why, in the user's context."
+      best: true
+    - text: "Yes. Publishing the code explains every decision."
+    - text: "Yes. Both just mean the system is open source."
+  research_shows: >
+    The NIST AI framework treats transparency, explainability and interpretability as distinct
+    characteristics that support each other. Transparency can answer "what happened" in the
+    system, explainability "how" a decision was made, and interpretability "why" it was made and
+    what it means to the user.
+  sources: [nist-ai-rmf-2023]
+  moral: Showing the parts isn't the same as explaining the decision.
+  review: draft
+  reviewed_by: ""
+
+- id: tra-009
+  type: transparency
+  style: scene
+  prompt: >
+    An applicant is turned down for a loan by an automated system and asks why. The lender says
+    the model is proprietary and gives no reason at all.
+  ask: What is the main problem with this answer?
+  choices:
+    - text: "Without some explanation, the applicant can't spot an error or seek a fix, even though the lender may protect proprietary details."
+      best: true
+    - text: "None. A proprietary model never needs explaining."
+    - text: "The lender must publish the whole model."
+    - text: "The applicant should simply apply again."
+  research_shows: >
+    The NIST AI framework says transparency is often necessary for actionable redress when an AI
+    system's outputs are incorrect or cause harm, and that it should be tailored to the role and
+    knowledge of the person asking. It also says transparency efforts should consider the need to
+    safeguard proprietary information: a reason can be given without publishing the model.
+  sources: [nist-ai-rmf-2023]
+  moral: A decision people can't question is a decision they can't correct.
+  review: draft
+  reviewed_by: ""

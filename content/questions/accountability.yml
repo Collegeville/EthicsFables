@@ -147,3 +147,87 @@
   moral: "If you do the statistics, the ethics are yours."
   review: reviewed
   reviewed_by: MAH
+
+- id: acc-008
+  type: accountability
+  style: assumption-check
+  prompt: "In the NIST AI Risk Management Framework, the four functions are steps done once, in order, starting with measuring the model."
+  ask: Which statement matches what the framework says?
+  choices:
+    - text: "No. GOVERN, a culture of risk management, is cross-cutting and runs through the other three: MAP, MEASURE and MANAGE."
+      best: true
+    - text: "Yes. Measure the model first, then decide on policies."
+    - text: "Yes. MANAGE comes first, then the others if problems appear."
+    - text: "No. The framework has only one function: testing."
+  research_shows: >
+    The framework's core has four functions: GOVERN, MAP, MEASURE and MANAGE. GOVERN is
+    designed to be cross-cutting, informing and infused throughout the other three. The framework
+    says the functions are not a checklist or an ordered set of steps, though after GOVERN most
+    users start with MAP, and the process should be iterative.
+  sources: [nist-ai-rmf-2023]
+  moral: Responsibility for AI starts with how an organization governs it, not with the test results.
+  review: draft
+  reviewed_by: ""
+
+- id: acc-009
+  type: accountability
+  style: assumption-check
+  prompt: "Once a vendor certifies an AI tool, the organization that uses it isn't responsible for what it does."
+  choices:
+    - text: "No. Every organization that builds, buys or deploys AI shares responsibility for whether and how to use it."
+      best: true
+    - text: "Yes. The vendor's certification transfers the responsibility."
+    - text: "Yes, unless the tool was free."
+    - text: "No. Only the users who type into the tool are responsible."
+  research_shows: >
+    The NIST AI framework says it is the joint responsibility of all AI actors to decide whether
+    AI is appropriate for a given context and how to use it responsibly. Its GOVERN function
+    covers the full product lifecycle, including the use of third-party software and data.
+    Buying a tool doesn't buy away the responsibility for using it.
+  sources: [nist-ai-rmf-2023]
+  moral: You can buy a tool, but not an excuse.
+  review: draft
+  reviewed_by: ""
+
+- id: acc-010
+  type: accountability
+  style: spot-the-flaw
+  prompt: >
+    An AI system flags possible fraud in benefit claims. Flagged claims are paused
+    automatically, and payments stop until the claim is cleared. The system did well on test
+    data.
+  ask: Which harm has the plan most clearly overlooked?
+  choices:
+    - text: "People wrongly flagged lose payments, with no person reviewing the decision and no clear way to appeal."
+      best: true
+    - text: "The system might flag too few claims."
+    - text: "Test data is never useful."
+    - text: "Nothing. Good test results mean the plan is safe."
+  research_shows: >
+    The NIST AI framework says risk management should put minimizing potential negative impacts
+    first, and may need human intervention where an AI system cannot detect or correct its own
+    errors. It adds that transparency is often needed for actionable redress when outputs are
+    wrong. Even a small error rate lands on real people.
+  sources: [nist-ai-rmf-2023]
+  moral: Ask what happens to the people the system gets wrong.
+  review: draft
+  reviewed_by: ""
+
+- id: acc-011
+  type: accountability
+  style: assumption-check
+  prompt: "If your software caused harm you never intended, you have no obligation to do anything about it."
+  choices:
+    - text: "No. When harm is unintended, those responsible are still obliged to undo or reduce it as much as they can."
+      best: true
+    - text: "Yes. Only intended harm creates an obligation."
+    - text: "Yes, as long as the software met its specification."
+    - text: "No. You must pay for any harm, whatever its cause."
+  research_shows: >
+    The ACM Code of Ethics (principle 1.2, Avoid harm) recognizes that well-intended actions can
+    lead to harm, and says that when harm is unintended, those responsible are obliged to undo or
+    mitigate it as much as possible.
+  sources: [acm-code-2018]
+  moral: Not meaning it doesn't mean not fixing it.
+  review: draft
+  reviewed_by: ""
