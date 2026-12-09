@@ -131,8 +131,8 @@
     system has those qualities. It also says accountability presupposes transparency.
   sources: [nist-ai-rmf-2023]
   moral: Transparency lets you check a system; it doesn't check it for you.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: tra-007
   type: transparency
@@ -153,8 +153,8 @@
     weigh what they're told if they don't know who, or what, is telling them.
   sources: [oecd-ai-2024, nist-ai-rmf-2023]
   moral: People deserve to know when they're talking to a machine.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: tra-008
   type: transparency
@@ -172,8 +172,8 @@
     what it means to the user.
   sources: [nist-ai-rmf-2023]
   moral: Showing the parts isn't the same as explaining the decision.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: tra-009
   type: transparency
@@ -195,5 +195,5 @@
     safeguard proprietary information: a reason can be given without publishing the model.
   sources: [nist-ai-rmf-2023]
   moral: A decision people can't question is a decision they can't correct.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

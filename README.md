@@ -10,8 +10,9 @@ Ethics rarely has one right answer, so EthicsFables asks things that can be chec
 
 EthicsFables went live for Unlimited play on 2026-12-09; daily puzzles start on 2026-12-10 (Mike moved the start from 2026-12-14).
 
-- **40 reviewed questions** came from ResearchFables, where Mike had already reviewed them (moved out on 2026-12-08, [ResearchFables #20](https://github.com/Collegeville/ResearchFables/pull/20)). Their wording is unchanged; each has a new id and an `origin` naming its ResearchFables id. They make 13 days of daily puzzles from `LAUNCH_DAY`, 2026-12-10, and 40 Unlimited puzzles.
-- **26 new questions are drafts.** None is published until Mike reviews it. Questions citing the ACM Code or the Belmont Report also wait on those sources being checked (`verified: no` in `content/sources.yml`).
+- **40 reviewed questions** came from ResearchFables, where Mike had already reviewed them (moved out on 2026-12-08, [ResearchFables #20](https://github.com/Collegeville/ResearchFables/pull/20)). Their wording is unchanged; each has a new id and an `origin` naming its ResearchFables id.
+- **26 new questions:** Mike accepted all 26 on 2026-12-09. 18 are published. The other 8 cite the ACM Code or the Belmont Report and stay marked `draft` until those sources are checked (`verified: no` in `content/sources.yml`), since the build publishes no reviewed question that cites an unchecked source. Once a source is checked, mark it `verified: yes` with the date and mark its questions reviewed.
+- **58 reviewed questions in all** make 19 days of daily puzzles from `LAUNCH_DAY`, 2026-12-10 (through 2026-12-28), and 58 Unlimited puzzles.
 
 ## How it plays
 
@@ -46,7 +47,7 @@ Each question is an **assumption check** (a common belief: what do the codes and
 
 ## Launching
 
-1. **`LAUNCH_DAY`** in `tools/build-bank.js` is 2026-12-10, the first daily puzzle; never change it now that it's set. Unlimited publishes as soon as there are reviewed questions (`tools/ready.js`). With 40 reviewed questions, daily puzzles run 13 days; FablesCore then replays the collection until more questions are reviewed. The family standard is 13 weeks ahead (about 273 reviewed questions) and 100 Unlimited, so the weekly Family check will list EthicsFables until the bank grows.
+1. **`LAUNCH_DAY`** in `tools/build-bank.js` is 2026-12-10, the first daily puzzle; never change it now that it's set. Unlimited publishes as soon as there are reviewed questions (`tools/ready.js`). With 58 reviewed questions, daily puzzles run 19 days; FablesCore then replays the collection until more questions are reviewed. The family standard is 13 weeks ahead (about 273 reviewed questions) and 100 Unlimited, so the weekly Family check will list EthicsFables until the bank grows.
 2. **One-time GitHub settings:** **Settings > Pages**, source **GitHub Actions**; and **Settings > Actions > General > Workflow permissions**, allow GitHub Actions to create and approve pull requests (for FablesCore updates).
 3. Add the game to the Collegeville site's Professional Skills shelf and the org profile, and to FablesCore's `registry.json`.
 

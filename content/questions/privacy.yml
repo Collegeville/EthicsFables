@@ -154,8 +154,8 @@
     new privacy risks by inferring who people are. Removing names is a start, not anonymity.
   sources: [sweeney-2000, nist-ai-rmf-2023]
   moral: Removing the name doesn't remove the person.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: pri-008
   type: privacy

@@ -20,8 +20,8 @@
     field itself.
   sources: [nist-ai-rmf-2023]
   moral: Leaving a field out doesn't leave its pattern out.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fai-002
   type: fairness
@@ -43,8 +43,8 @@
     people. A good overall score can hide a group the system fails.
   sources: [nist-ai-rmf-2023, gender-shades-2018]
   moral: An average can hide the people a system fails.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fai-003
   type: fairness
@@ -63,8 +63,8 @@
     make existing disparities worse.
   sources: [nist-ai-rmf-2023]
   moral: Balanced numbers are a start, not the finish.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fai-004
   type: fairness
@@ -83,8 +83,8 @@
     source among several.
   sources: [nist-ai-rmf-2023]
   moral: Bias lives in data, in organizations, and in us.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fai-005
   type: fairness
@@ -107,8 +107,8 @@
     where repairs were made show past decisions, not only past need.
   sources: [nist-ai-rmf-2023]
   moral: Ask who's affected, and whether the past you're learning from was fair.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fai-006
   type: fairness
@@ -127,8 +127,8 @@
     giving up on fairness.
   sources: [nist-ai-rmf-2023]
   moral: Hard to define isn't the same as impossible to manage.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: fai-007
   type: fairness
@@ -150,5 +150,5 @@
     fair.
   sources: [nist-ai-rmf-2023]
   moral: Judge a system by what it does, not what its builders meant.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
