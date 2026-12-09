@@ -4,7 +4,7 @@ window.ETHICSFABLES_BANK = {
  "game": "EthicsFables",
  "seed": "ethicsfables",
  "generator": "build-bank.js v1",
- "firstDay": "2026-12-14",
+ "firstDay": "2026-12-10",
  "types": {
   "fairness": {
    "name": "Fairness and Bias",
@@ -53,10 +53,10 @@ window.ETHICSFABLES_BANK = {
   {
    "id": "ef-d-0001",
    "serial": 1,
-   "date": "2026-12-14",
-   "difficulty": 1,
+   "date": "2026-12-10",
+   "difficulty": 4,
    "capstone": false,
-   "level": 1,
+   "level": 4,
    "parts": [
     {
      "id": "ef-d-0001a",
@@ -195,10 +195,10 @@ window.ETHICSFABLES_BANK = {
   {
    "id": "ef-d-0002",
    "serial": 2,
-   "date": "2026-12-15",
-   "difficulty": 2,
+   "date": "2026-12-11",
+   "difficulty": 5,
    "capstone": false,
-   "level": 2,
+   "level": 5,
    "parts": [
     {
      "id": "ef-d-0002a",
@@ -300,10 +300,10 @@ window.ETHICSFABLES_BANK = {
   {
    "id": "ef-d-0003",
    "serial": 3,
-   "date": "2026-12-16",
-   "difficulty": 3,
+   "date": "2026-12-12",
+   "difficulty": 6,
    "capstone": false,
-   "level": 3,
+   "level": 6,
    "parts": [
     {
      "id": "ef-d-0003a",
@@ -400,10 +400,10 @@ window.ETHICSFABLES_BANK = {
   {
    "id": "ef-d-0004",
    "serial": 4,
-   "date": "2026-12-17",
-   "difficulty": 4,
-   "capstone": false,
-   "level": 4,
+   "date": "2026-12-13",
+   "difficulty": 7,
+   "capstone": true,
+   "level": "capstone",
    "parts": [
     {
      "id": "ef-d-0004a",
@@ -499,10 +499,10 @@ window.ETHICSFABLES_BANK = {
   {
    "id": "ef-d-0005",
    "serial": 5,
-   "date": "2026-12-18",
-   "difficulty": 5,
+   "date": "2026-12-14",
+   "difficulty": 1,
    "capstone": false,
-   "level": 5,
+   "level": 1,
    "parts": [
     {
      "id": "ef-d-0005a",
@@ -599,10 +599,10 @@ window.ETHICSFABLES_BANK = {
   {
    "id": "ef-d-0006",
    "serial": 6,
-   "date": "2026-12-19",
-   "difficulty": 6,
+   "date": "2026-12-15",
+   "difficulty": 2,
    "capstone": false,
-   "level": 6,
+   "level": 2,
    "parts": [
     {
      "id": "ef-d-0006a",
@@ -698,10 +698,10 @@ window.ETHICSFABLES_BANK = {
   {
    "id": "ef-d-0007",
    "serial": 7,
-   "date": "2026-12-20",
-   "difficulty": 7,
-   "capstone": true,
-   "level": "capstone",
+   "date": "2026-12-16",
+   "difficulty": 3,
+   "capstone": false,
+   "level": 3,
    "parts": [
     {
      "id": "ef-d-0007a",
@@ -797,10 +797,10 @@ window.ETHICSFABLES_BANK = {
   {
    "id": "ef-d-0008",
    "serial": 8,
-   "date": "2026-12-21",
-   "difficulty": 1,
+   "date": "2026-12-17",
+   "difficulty": 4,
    "capstone": false,
-   "level": 1,
+   "level": 4,
    "parts": [
     {
      "id": "ef-d-0008a",
@@ -897,10 +897,10 @@ window.ETHICSFABLES_BANK = {
   {
    "id": "ef-d-0009",
    "serial": 9,
-   "date": "2026-12-22",
-   "difficulty": 2,
+   "date": "2026-12-18",
+   "difficulty": 5,
    "capstone": false,
-   "level": 2,
+   "level": 5,
    "parts": [
     {
      "id": "ef-d-0009a",
@@ -996,10 +996,10 @@ window.ETHICSFABLES_BANK = {
   {
    "id": "ef-d-0010",
    "serial": 10,
-   "date": "2026-12-23",
-   "difficulty": 3,
+   "date": "2026-12-19",
+   "difficulty": 6,
    "capstone": false,
-   "level": 3,
+   "level": 6,
    "parts": [
     {
      "id": "ef-d-0010a",
@@ -1096,10 +1096,10 @@ window.ETHICSFABLES_BANK = {
   {
    "id": "ef-d-0011",
    "serial": 11,
-   "date": "2026-12-24",
-   "difficulty": 4,
-   "capstone": false,
-   "level": 4,
+   "date": "2026-12-20",
+   "difficulty": 7,
+   "capstone": true,
+   "level": "capstone",
    "parts": [
     {
      "id": "ef-d-0011a",
@@ -1195,10 +1195,10 @@ window.ETHICSFABLES_BANK = {
   {
    "id": "ef-d-0012",
    "serial": 12,
-   "date": "2026-12-25",
-   "difficulty": 5,
+   "date": "2026-12-21",
+   "difficulty": 1,
    "capstone": false,
-   "level": 5,
+   "level": 1,
    "parts": [
     {
      "id": "ef-d-0012a",
@@ -1294,10 +1294,10 @@ window.ETHICSFABLES_BANK = {
   {
    "id": "ef-d-0013",
    "serial": 13,
-   "date": "2026-12-26",
-   "difficulty": 6,
+   "date": "2026-12-22",
+   "difficulty": 2,
    "capstone": false,
-   "level": 6,
+   "level": 2,
    "parts": [
     {
      "id": "ef-d-0013a",
