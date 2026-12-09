@@ -54,7 +54,7 @@ Each question is an **assumption check** (a common belief: what do the codes and
 
 `.github/workflows/publish.yml` tests, then builds `dist/` with only reviewed daily puzzles through today, and deploys to GitHub Pages every day and on every push to `main`, but only once `tools/ready.js` finds a reviewed daily puzzle on or before today. `preview.html`, `puzzles/preview.js` and `content/` are never published. The `fables-core` folder is FablesCore, kept current by the **Update FablesCore** workflow.
 
-`tools/content.js` is shared with ResearchFables: keep the two copies the same.
+`tools/content.js` is shared with ResearchFables, ChartFables, SecurityFables and CheckFables: keep the copies the same.
 
 ## Tests
 
