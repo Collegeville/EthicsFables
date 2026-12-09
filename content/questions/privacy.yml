@@ -219,8 +219,8 @@
     informed consent.
   sources: [belmont-1979]
   moral: Consent is understanding and free choice, not just a signature.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: pri-011
   type: privacy

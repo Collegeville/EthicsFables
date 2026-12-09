@@ -4010,6 +4010,74 @@ window.ETHICSFABLES_BANK = {
    "moral": "When thoughtful people disagree, be wary of anyone who says it's settled.",
    "review": "reviewed",
    "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-int-015",
+   "serial": 59,
+   "concept": "research-integrity",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "int-015",
+   "kind": "choice",
+   "type": "research-integrity",
+   "style": "scene",
+   "label": "Research Integrity",
+   "lead": "The situation",
+   "prompt": "A team testing a new AI health app enrolls only patients at a free clinic, because they're easy to recruit. If it works, the app will be sold mainly to people with good insurance.",
+   "ask": "Which principle of research ethics does this most directly concern?",
+   "choices": [
+    "Beneficence: the app must work well.",
+    "Justice: the burdens of research and its benefits should be shared fairly.",
+    "Respect for persons: participants must be able to read the consent form.",
+    "None. Recruiting whoever is easiest is standard practice."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The Belmont Report names three principles: respect for persons, beneficence and justice. Justice asks who bears the burdens of research and who receives its benefits, and warns against selecting participants because they are easily available or in a compromised position when the benefits will go to others.",
+   "sources": [
+    {
+     "id": "belmont-1979",
+     "citation": "National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research. \"The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research.\" 1979.",
+     "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html"
+    }
+   ],
+   "moral": "Ask who carries the risk, and who gets the benefit.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-pri-010",
+   "serial": 60,
+   "concept": "privacy",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "pri-010",
+   "kind": "choice",
+   "type": "privacy",
+   "style": "assumption-check",
+   "label": "Privacy and Consent",
+   "lead": "Common belief",
+   "prompt": "If people sign up for a study, informed consent is taken care of.",
+   "ask": "Which statement matches what the codes and standards say?",
+   "choices": [
+    "Yes, if the form is long enough to cover everything.",
+    "Yes. Signing up shows they agreed.",
+    "No. Consent also needs the right information, real understanding of it, and a free choice without pressure.",
+    "No. Consent is only needed for medical studies."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The Belmont Report sets out informed consent as three elements: information (what people need to decide), comprehension (presented so they can understand it), and voluntariness (free of coercion and undue influence). A signature without understanding or a free choice isn't informed consent.",
+   "sources": [
+    {
+     "id": "belmont-1979",
+     "citation": "National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research. \"The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research.\" 1979.",
+     "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html"
+    }
+   ],
+   "moral": "Consent is understanding and free choice, not just a signature.",
+   "review": "reviewed",
+   "puzzleVersion": 1
   }
  ]
 };

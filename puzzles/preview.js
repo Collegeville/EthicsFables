@@ -1615,7 +1615,7 @@ window.ETHICSFABLES_PREVIEW = {
       }
      ],
      "moral": "Ask who carries the risk, and who gets the benefit.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "ef-d-0015d",
@@ -1652,7 +1652,7 @@ window.ETHICSFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "ef-d-0016",
@@ -2052,10 +2052,10 @@ window.ETHICSFABLES_PREVIEW = {
       }
      ],
      "moral": "Consent is understanding and free choice, not just a signature.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "ef-d-0020",
@@ -4134,8 +4134,8 @@ window.ETHICSFABLES_PREVIEW = {
     }
    ],
    "moral": "Ask who carries the risk, and who gets the benefit.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "ef-u-pri-007",
@@ -4280,8 +4280,8 @@ window.ETHICSFABLES_PREVIEW = {
     }
    ],
    "moral": "Consent is understanding and free choice, not just a signature.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "ef-u-pri-011",

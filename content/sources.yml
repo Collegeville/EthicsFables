@@ -203,11 +203,19 @@
     Research. "The Belmont Report: Ethical Principles and Guidelines for the Protection of Human
     Subjects of Research." 1979.
   url: https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html
-  verified: no
+  checked: 2026-12-09
+  verified: yes
   notes: >
-    The page blocks automated reading. Mike: check the three principles (respect for persons,
-    beneficence, justice) and their applications (informed consent, assessment of risks and
-    benefits, selection of subjects) in a browser, then set verified: yes with the date.
+    The HHS page blocks automated reading, so the text was checked in the report as printed in the
+    Federal Register, 44 FR 23192, April 18, 1979 (govinfo.gov, FR-1979-04-18). Read: three basic
+    principles, "respect for persons, beneficence and justice"; beneficence's rules "(1) do not
+    harm and (2) maximize possible benefits and minimize possible harms"; justice asks "Who ought
+    to receive the benefits of research and bear its burdens?", warns against classes being
+    selected "simply because of their easy availability, their compromised position" or their
+    manipulability, and against research that would "unduly involve persons from groups
+    unlikely to be among the beneficiaries"; informed consent has "three elements: information,
+    comprehension and voluntariness", the last requiring "conditions free of coercion and undue
+    influence".
 
 - id: sweeney-2000
   kind: study
