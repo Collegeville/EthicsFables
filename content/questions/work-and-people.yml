@@ -1,0 +1,68 @@
+# Work and People.
+# A debate area: questions ask about the arguments, not the verdict. New questions start as
+# drafts.
+
+- id: wrk-001
+  type: work-and-people
+  style: scene
+  prompt: >
+    Two managers debate automating their call center. One says the AI system will cut wait
+    times. The other agrees it will, but says the company owes something to the staff whose jobs
+    will change.
+  ask: Where do they actually disagree?
+  choices:
+    - text: "On what the company owes its workers, not on whether wait times will fall."
+      best: true
+    - text: "On whether the AI system will cut wait times."
+    - text: "On whether customers want shorter waits."
+    - text: "They don't disagree at all."
+  research_shows: >
+    Both accept the same prediction; they differ on values. The OECD AI Principles put inclusive
+    growth and well-being first among their principles, and recommend that governments build
+    human capacity and prepare for labour market transition. Naming whether a dispute is about
+    facts or values is the first step in settling it, or in disagreeing well.
+  sources: [oecd-ai-2024]
+  moral: Before you argue, find out whether you disagree on facts or on values.
+  review: draft
+  reviewed_by: ""
+
+- id: wrk-002
+  type: work-and-people
+  style: spot-the-flaw
+  prompt: >
+    A company plans to automate shift scheduling for its warehouse. To shape the system, the
+    project team gathers input from managers and from customers who want faster deliveries.
+  ask: Who is most clearly missing?
+  choices:
+    - text: "The warehouse workers whose schedules and jobs the system will change."
+      best: true
+    - text: "The company's competitors."
+    - text: "No one. Managers already speak for their staff."
+    - text: "The software vendor's sales team."
+  research_shows: >
+    The ACM Code of Ethics opens by asking computing professionals to contribute to society and to
+    human well-being, acknowledging that all people are stakeholders in computing. The NIST AI
+    framework adds that views from a broad set of interested parties help identify risks and
+    impacts. The people a system acts on are stakeholders, whether or not they asked for it.
+  sources: [acm-code-2018, nist-ai-rmf-2023]
+  moral: The people a system acts on belong in the room.
+  review: draft
+  reviewed_by: ""
+
+- id: wrk-003
+  type: work-and-people
+  style: assumption-check
+  prompt: "The question of AI and jobs is settled: automation always destroys more jobs than it creates."
+  choices:
+    - text: "No. Effects differ by job and over time, informed people disagree, and international principles focus on preparing people for the transition."
+      best: true
+    - text: "Yes. Every study agrees that AI destroys jobs."
+    - text: "No. It is settled the other way: AI always creates more jobs than it destroys."
+  research_shows: >
+    This is an open debate, so EthicsFables asks about the arguments, not the verdict. The OECD AI
+    Principles don't predict an outcome; they recommend building human capacity and preparing for
+    labour market transition, and put inclusive growth and well-being among their principles.
+  sources: [oecd-ai-2024]
+  moral: When thoughtful people disagree, be wary of anyone who says it's settled.
+  review: draft
+  reviewed_by: ""

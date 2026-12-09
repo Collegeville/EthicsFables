@@ -1,0 +1,247 @@
+# Privacy and Consent.
+# Questions with an `origin` came from ResearchFables (moved 2026-12-08, already reviewed by Mike);
+# their wording is unchanged. New questions start as drafts.
+
+- id: pri-001
+  origin: ResearchFables ai-021
+  type: privacy
+  style: scene
+  prompt: >
+    You have been asked to review a manuscript for a journal, and you'd like an AI tool to help you
+    summarize it and draft your comments.
+  choices:
+    - text: "Check the journal's policy and ask the editor for permission first, since uploading a confidential manuscript to an AI tool may break that confidentiality."
+      best: true
+    - text: "Go ahead, since the review will still be yours."
+    - text: "Go ahead, as long as you mention it in the review."
+    - text: "Go ahead, but remove the authors' names first."
+  research_shows: >
+    ICMJE's recommendations say reviewers must ask the journal for permission before using AI
+    tools to help with a review, and should be aware that AI tools can break the confidentiality of
+    the manuscript. They also note that AI output can be incorrect, incomplete or biased.
+  sources: [icmje-peer-review]
+  moral: Ask before a confidential manuscript goes anywhere, including into a tool.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: pri-002
+  origin: ResearchFables ai-024
+  type: privacy
+  style: assumption-check
+  prompt: >
+    A personal AI policy needs to say how you'll disclose AI use, but not what you'll paste
+    into an AI tool.
+  choices:
+    - text: "No. A complete policy also says what you will and won't share with a tool, and why."
+      best: true
+    - text: "Right, what goes into a tool stays private anyway."
+    - text: "Right, only the finished work matters."
+    - text: "No, but only for work documents."
+  research_shows: >
+    One of the five questions in the Corpus AI Usage Policy Development Kit is about
+    privacy: what data-protection practices you'll follow, including what you will and won't
+    paste into a tool, and why.
+  sources: [corpus-ai-usage-policy]
+  moral: "Decide what goes in before you type."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: pri-003
+  origin: ResearchFables ai-034
+  type: privacy
+  style: scene
+  prompt: >
+    You want an AI tool to help sort interview transcripts that include participants' names
+    and personal details.
+  choices:
+    - text: "Don't upload them to an external AI tool unless the participants have consented and there's a clear purpose; remove or protect the personal data first."
+      best: true
+    - text: "Upload them; the tool is only sorting text."
+    - text: "Upload them, but delete the chat afterwards."
+    - text: "Upload them if the tool is popular and widely trusted."
+  research_shows: >
+    The European Commission's living guidelines say researchers should not give third
+    parties' personal data to external generative AI systems unless the individuals have
+    given consent and there is a clear goal for using the data, in line with data-protection
+    rules. They also note that uploaded input may be used for other purposes, such as
+    training future models.
+  sources: [ec-ai-living-guidelines]
+  moral: "Other people's data isn't yours to upload."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: pri-004
+  origin: ResearchFables fair-034
+  type: privacy
+  style: scene
+  prompt: >
+    A study of a new exercise program carries a small risk of injury. The researcher worries
+    that explaining the risk will put people off joining.
+  choices:
+    - text: "Explain the risk clearly anyway: participants must give informed consent."
+      best: true
+    - text: "Leave it out, since the risk is small."
+    - text: "Mention it only to people who ask."
+    - text: "Explain it once the study is over."
+  research_shows: >
+    OpenStax's Introductory Statistics says participants must give informed consent, which
+    means the risks of participation must be clearly explained to the subjects of the study.
+  sources: [openstax-stats-1-4]
+  moral: "People can only agree to risks they know about."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: pri-005
+  origin: ResearchFables stat-019
+  type: privacy
+  style: scene
+  prompt: >
+    You are given a dataset of patient records for a class project. It includes names, birth dates
+    and addresses, which your analysis doesn't need.
+  choices:
+    - text: "Protect the people in the data: work without the identifying details you don't need, keep the data secure, and follow the rules you were given for using it."
+      best: true
+    - text: "Use it as it is, since it was given to you."
+    - text: "Share it with classmates so everyone can check your work."
+    - text: "Post a few example records in your report to show what the data look like."
+  research_shows: >
+    The ASA's Ethical Guidelines for Statistical Practice ask practitioners to protect the privacy
+    and confidentiality of the people whose data they use, and to follow the conditions under which
+    the data were provided. Removing details the analysis doesn't need is one simple way to lower
+    the risk.
+  sources: [asa-ethics-2022]
+  moral: The people in the data are still people.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: pri-006
+  origin: ResearchFables stat-021
+  type: privacy
+  style: scene
+  prompt: >
+    You want to study how often people visit their doctor, and you are offered a large dataset
+    that an insurance company collected for billing.
+  choices:
+    - text: "Find out how and why the data were collected, check whether they fit your question, and report the limits that come from their original purpose."
+      best: true
+    - text: "Use it, since a large dataset is always reliable."
+    - text: "Use it, and leave out any mention of where it came from."
+    - text: "Refuse it, since data collected for another purpose can never be used."
+  research_shows: >
+    The ASA's ethical guidelines ask practitioners to communicate where their data came from and
+    how fit they are for the use at hand, and to be open about assumptions and limitations. Data
+    gathered for billing, for example, may leave out visits that weren't billed or people without
+    that insurance.
+  sources: [asa-ethics-2022]
+  moral: Ask what the data were collected for before asking them something new.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: pri-007
+  type: privacy
+  style: assumption-check
+  prompt: "Once names, addresses and phone numbers are removed, a dataset about people is anonymous."
+  choices:
+    - text: "No. A few ordinary details, such as ZIP code, birth date and gender, can single people out when linked with other data."
+      best: true
+    - text: "Yes. Without names, no one can be identified."
+    - text: "Yes, as long as the data stays inside the company."
+    - text: "No. Data about people can never be shared in any form."
+  research_shows: >
+    Sweeney's study of U.S. Census data found that most people likely had a unique combination of
+    5-digit ZIP code, gender and date of birth, and showed how linking released health data to a
+    purchased voter list could re-identify people. The NIST AI framework adds that AI can create
+    new privacy risks by inferring who people are. Removing names is a start, not anonymity.
+  sources: [sweeney-2000, nist-ai-rmf-2023]
+  moral: Removing the name doesn't remove the person.
+  review: draft
+  reviewed_by: ""
+
+- id: pri-008
+  type: privacy
+  style: scene
+  prompt: >
+    Your team has a large set of customer support chats, collected to resolve complaints. A
+    manager suggests using them to train a marketing model.
+  choices:
+    - text: "First check whether that use fits why the chats were collected and what customers were told, and get approval before reusing them."
+      best: true
+    - text: "Go ahead. The company already has the data."
+    - text: "Go ahead, as long as the model is only used internally."
+    - text: "Delete the chats, since any reuse is forbidden."
+  research_shows: >
+    The ACM Code of Ethics (principle 1.6, Respect privacy) asks computing professionals to use
+    personal information only for legitimate ends, to collect only what is needed, and to be
+    open about how data is used. Data gathered for one purpose isn't automatically fair game for
+    another.
+  sources: [acm-code-2018]
+  moral: Data collected for one purpose isn't a blank check for the next.
+  review: draft
+  reviewed_by: ""
+
+- id: pri-009
+  type: privacy
+  style: spot-the-flaw
+  prompt: >
+    To save time, a team lead pastes a spreadsheet of coworkers' performance reviews into a
+    public AI tool and asks for a summary of each person.
+  ask: What is the main problem?
+  choices:
+    - text: "Confidential information about other people went to an outside service without their consent or the employer's permission."
+      best: true
+    - text: "The summary might be too short."
+    - text: "Nothing, as long as the summaries are accurate."
+    - text: "The team lead should have used a paid tool instead."
+  research_shows: >
+    The ACM Code of Ethics (principle 1.7, Honor confidentiality) asks professionals to protect
+    confidential information unless they have permission or a legal or ethical duty to disclose
+    it. The NIST AI framework lists privacy values such as confidentiality and control among
+    the things that should guide how AI is used. Pasting it into a tool is still disclosing it.
+  sources: [acm-code-2018, nist-ai-rmf-2023]
+  moral: Pasting it into a tool is sharing it.
+  review: draft
+  reviewed_by: ""
+
+- id: pri-010
+  type: privacy
+  style: assumption-check
+  prompt: "If people sign up for a study, informed consent is taken care of."
+  choices:
+    - text: "No. Consent also needs the right information, real understanding of it, and a free choice without pressure."
+      best: true
+    - text: "Yes. Signing up shows they agreed."
+    - text: "Yes, if the form is long enough to cover everything."
+    - text: "No. Consent is only needed for medical studies."
+  research_shows: >
+    The Belmont Report sets out informed consent as three elements: information (what people need
+    to decide), comprehension (presented so they can understand it), and voluntariness (free of
+    coercion and undue influence). A signature without understanding or a free choice isn't
+    informed consent.
+  sources: [belmont-1979]
+  moral: Consent is understanding and free choice, not just a signature.
+  review: draft
+  reviewed_by: ""
+
+- id: pri-011
+  type: privacy
+  style: spot-the-flaw
+  prompt: >
+    A study of an AI study-planner app asks students to share their app usage. The team decides
+    to also record each student's location all day, since it is easy to collect and might be
+    interesting later.
+  ask: What is the main flaw?
+  choices:
+    - text: "It collects sensitive data the study doesn't need, adding risk to students without a matching benefit."
+      best: true
+    - text: "Location data is too large to store."
+    - text: "Nothing, if students agree to the app's terms."
+    - text: "The study should also record students' messages."
+  research_shows: >
+    The Belmont Report's principle of beneficence asks researchers to maximize possible benefits
+    and minimize possible harms. The ACM Code of Ethics (1.6) asks professionals to collect only
+    the personal information that is needed. Data that is easy to collect still carries risk for
+    the people it describes.
+  sources: [belmont-1979, acm-code-2018]
+  moral: Collect what you need, not what you can.
+  review: draft
+  reviewed_by: ""

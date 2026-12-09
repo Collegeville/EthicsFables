@@ -1,0 +1,45 @@
+/* EthicsFables: the question card, choices, and "What research shows". Colors come from
+   FablesCore's shared variables, so light and dark themes both work. */
+.ef-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: 0 0 8px; color: var(--muted); font-size: 0.9rem; }
+.ef-badge { font-size: 1.1rem; }
+.ef-draft { padding: 1px 8px; border: 1px dashed var(--muted); border-radius: 999px; font-size: 0.8rem; }
+
+.ef-card { margin: 0 0 10px; padding: 12px 14px; border-left: 4px solid var(--accent); border-radius: 6px; background: var(--surface, var(--paper)); }
+.ef-lead { margin: 0 0 4px; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
+.ef-prompt { margin: 0; line-height: 1.5; }
+.ef-assumption-check .ef-prompt { font-style: italic; }
+.ef-ask { margin: 0 0 4px; font-weight: 700; }
+
+.ef-choices { display: grid; gap: 8px; margin: 8px 0 0; padding: 0; list-style: none; }
+.ef-choice {
+  display: flex; gap: 10px; align-items: flex-start; width: 100%; padding: 10px 12px;
+  border: 1px solid var(--line); border-radius: 8px; background: var(--paper); color: var(--ink);
+  font: inherit; line-height: 1.45; text-align: left; cursor: pointer;
+}
+.ef-choice:hover:not(:disabled) { border-color: var(--accent); }
+.ef-choice:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.ef-choice:disabled { cursor: default; }
+.ef-choice.tried { color: var(--muted); }
+.ef-choice.tried > span:last-child { text-decoration: line-through; }
+.ef-choice.is-answer { border: 2px solid var(--good); background: var(--good-soft); color: var(--ink); }
+.ef-letter { flex: none; min-width: 1.2em; font-weight: 700; color: var(--muted); }
+
+.ef-shows { margin: 10px 0; text-align: left; }
+.ef-shows h3 { margin: 0 0 6px; font-size: 1rem; }
+.ef-shows p { margin: 0 0 8px; line-height: 1.5; }
+.ef-note { font-size: 0.9rem; }
+.ef-sources { margin: 0; padding-left: 18px; font-size: 0.85rem; line-height: 1.45; }
+.ef-sources a { color: inherit; font-weight: 700; }
+.ef-checked { color: var(--muted); }
+
+/* Reading Papers: a table or figure the passage describes, with the same numbers in words. */
+.ef-table { margin: 10px 0 0; }
+.ef-table-scroll { overflow-x: auto; }
+.ef-table table { border-collapse: collapse; font-size: 0.92rem; }
+.ef-table caption { caption-side: top; text-align: left; font-weight: 700; padding: 0 0 4px; white-space: nowrap; }
+.ef-table th, .ef-table td { padding: 4px 10px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+.ef-table thead th { color: var(--muted); font-weight: 600; }
+.ef-table tbody th, .ef-table thead th:first-child { text-align: left; }
+.ef-table tbody th { font-weight: 600; }
+.ef-table-words { margin: 6px 0 0; color: var(--muted); font-size: 0.85rem; line-height: 1.45; }
+.ef-table-words span { font-weight: 700; }

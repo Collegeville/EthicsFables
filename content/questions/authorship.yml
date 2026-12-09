@@ -1,0 +1,215 @@
+# Authorship and Credit.
+# Questions with an `origin` came from ResearchFables (moved 2026-12-08, already reviewed by Mike);
+# their wording is unchanged. New questions start as drafts.
+
+- id: aut-001
+  origin: ResearchFables ai-016
+  type: authorship
+  style: assumption-check
+  prompt: "AI tools can't be authors only because journal rules haven't caught up yet."
+  choices:
+    - text: "No. Authorship carries duties a tool can't meet: taking responsibility for the work, declaring conflicts of interest, and agreeing to copyright and license terms."
+      best: true
+    - text: "Yes. Once the tools are good enough, they will be listed as authors."
+    - text: "Yes. The rule is only about avoiding confusion over names."
+    - text: "No. AI tools can't be authors because they make mistakes."
+  research_shows: >
+    COPE's position statement says AI tools can't meet the requirements for authorship, because
+    they can't take responsibility for the submitted work, can't say whether they have conflicts of
+    interest, and can't manage copyright and license agreements. ICMJE gives the same reason about
+    responsibility for the work's accuracy and integrity.
+  sources: [cope-ai-2023, icmje-ai]
+  moral: An author is someone who can answer for the work.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: aut-002
+  origin: ResearchFables ai-017
+  type: authorship
+  style: scene
+  prompt: >
+    An AI tool gave you a clear explanation of a method, and you want to quote it in your paper,
+    citing the tool as its author.
+  choices:
+    - text: "Find, check and cite the original sources for the method, and disclose the tool's help as the journal asks; the tool isn't an author."
+      best: true
+    - text: "Cite the tool as the author, since it wrote the explanation."
+    - text: "Quote it without any citation, since the tool isn't a person."
+    - text: "Cite the company that makes the tool as the author."
+  research_shows: >
+    ICMJE's guidance says AI tools should not be listed as authors, because they can't be
+    responsible for the accuracy, integrity and originality of the work. The explanation's ideas
+    come from somewhere: the sources behind a method are what a reader needs, and they need
+    checking, since the tool can be wrong.
+  sources: [icmje-ai]
+  moral: Cite the source of the idea, not the tool that repeated it.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: aut-003
+  origin: ResearchFables rev-009
+  type: authorship
+  style: assumption-check
+  prompt: "Getting the funding for a project, or leading the research group, is enough to be an author on its papers."
+  choices:
+    - text: "No. Under major editor guidelines such as ICMJE's, funding or general supervision alone doesn't make someone an author; those contributions are acknowledged instead."
+      best: true
+    - text: "Yes. The group leader is always an author."
+    - text: "Yes, if the funding was large."
+    - text: "No. People who get funding should never be authors."
+  research_shows: >
+    ICMJE's recommendations give four criteria for authorship, all of which must be met:
+    substantial contributions to the work, drafting or critically revising it, approving the final
+    version, and agreeing to be accountable for it. They list acquiring funding and general
+    supervision of a research group as contributions that, on their own, don't qualify.
+  sources: [icmje-authorship]
+  moral: Authorship is earned by the work on the paper, not the role in the group.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: aut-004
+  origin: ResearchFables rev-010
+  type: authorship
+  style: scene
+  prompt: >
+    A colleague who analyzed some of the data wants to be listed as an author, but says they don't
+    have time to read the final version and would rather not be answerable for the rest of the
+    paper.
+  choices:
+    - text: "Explain that authors approve the final version and agree to be accountable for the work; if they can't, acknowledge their contribution instead."
+      best: true
+    - text: "List them anyway, since they did some of the work."
+    - text: "List them, and add a note that they didn't read the paper."
+    - text: "Leave them out entirely, with no mention."
+  research_shows: >
+    ICMJE's criteria require every author to approve the version to be published and to agree to
+    be accountable for all aspects of the work. Contributors who don't meet all four criteria are
+    acknowledged rather than listed as authors.
+  sources: [icmje-authorship]
+  moral: An author signs off on the whole paper.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: aut-005
+  origin: ResearchFables rev-011
+  type: authorship
+  style: assumption-check
+  prompt: "People who helped with a study but don't qualify as authors needn't be mentioned at all."
+  choices:
+    - text: "No. Contributors who don't meet the authorship criteria should be acknowledged for what they did."
+      best: true
+    - text: "Yes. Only authors are named in a paper."
+    - text: "Yes, unless they ask to be mentioned."
+    - text: "No. Everyone who helped should be listed as an author."
+  research_shows: >
+    ICMJE's recommendations say that contributors who don't meet all four authorship criteria
+    should be acknowledged, for example for collecting data, providing technical help or writing
+    assistance. The recommendations also say to get their permission to be named.
+  sources: [icmje-authorship]
+  moral: Credit everyone who helped, in the right place.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: aut-006
+  origin: ResearchFables rev-014
+  type: authorship
+  style: assumption-check
+  prompt: "Each author of a paper is answerable only for the part they did themselves."
+  choices:
+    - text: "No. Under ICMJE's criteria, authors are accountable for their own part and should also know which co-authors did the other parts and have confidence in them."
+      best: true
+    - text: "Yes. No one can vouch for work they didn't do."
+    - text: "Yes, unless they are the first author."
+    - text: "No. Every author must redo every part of the work."
+  research_shows: >
+    ICMJE's recommendations say that, besides being accountable for the parts they did, an author
+    should be able to identify which co-authors are responsible for specific other parts of the
+    work and have confidence in the integrity of their co-authors' contributions.
+  sources: [icmje-authorship]
+  moral: Authors share responsibility for the whole paper.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: aut-007
+  origin: ResearchFables rev-015
+  type: authorship
+  style: scene
+  prompt: >
+    A team member made a substantial contribution to a study, but the paper was drafted and
+    submitted without asking them to review or approve it.
+  choices:
+    - text: "Give them the chance to review the draft and approve the final version, so they can meet the authorship criteria."
+      best: true
+    - text: "Leave them off, since they didn't help write it."
+    - text: "List them as an author without asking them."
+    - text: "Mention them only in a footnote."
+  research_shows: >
+    ICMJE's recommendations say the authorship criteria are not meant to keep people who made
+    substantial contributions from becoming authors by denying them the chance to meet the other
+    criteria. Such people should be given the opportunity to take part in reviewing, drafting and
+    final approval of the paper.
+  sources: [icmje-authorship]
+  moral: Don't use the criteria to shut people out.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: aut-008
+  origin: ResearchFables stat-022
+  type: authorship
+  style: assumption-check
+  prompt: "Using another analyst's code or results in your report is fine without credit, if you made it better."
+  choices:
+    - text: "No. Credit the work of others that you use, whether you changed it or not."
+      best: true
+    - text: "Yes. Improving it makes it yours."
+    - text: "Yes, if the code was posted publicly."
+    - text: "No, so you should never reuse anyone's code."
+  research_shows: >
+    The ASA's ethical guidelines ask practitioners to respect and acknowledge the contributions and
+    intellectual property of others. Reusing good work is common and useful; passing it off as
+    your own is not.
+  sources: [asa-ethics-2022]
+  moral: Build on others' work, and say whose work it was.
+  review: reviewed
+  reviewed_by: MAH
+
+
+- id: aut-009
+  type: authorship
+  style: scene
+  prompt: >
+    You build a product using an open-source library. To keep the code tidy, a teammate suggests
+    deleting the library's license notice and credits.
+  choices:
+    - text: "Keep the license and credits, and follow the license's terms."
+      best: true
+    - text: "Delete them. Open-source code is free to use however you like."
+    - text: "Delete them, as long as the product is free."
+    - text: "Stop using all open-source code."
+  research_shows: >
+    The ACM Code of Ethics (principle 1.5) asks professionals to respect the work required to
+    produce new ideas, inventions, creative works and computing artifacts, credit the creators,
+    and honor copyrights, licenses and other ways of protecting authors' work.
+  sources: [acm-code-2018]
+  moral: Free to use isn't free of credit.
+  review: draft
+  reviewed_by: ""
+
+- id: aut-010
+  type: authorship
+  style: assumption-check
+  prompt: "Anything that can be found online is free to use as training data for an AI system."
+  choices:
+    - text: "No. Training data may be protected by copyright, and its use should follow intellectual property law."
+      best: true
+    - text: "Yes. Public means free to use."
+    - text: "Yes, as long as the AI system is for research."
+    - text: "No. AI systems may never use data from the internet."
+  research_shows: >
+    The NIST AI framework says training data may be subject to copyright and should follow
+    applicable intellectual property laws. It also says keeping track of where training data
+    came from supports both transparency and accountability.
+  sources: [nist-ai-rmf-2023]
+  moral: Findable isn't the same as yours to use.
+  review: draft
+  reviewed_by: ""

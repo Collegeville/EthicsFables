@@ -1,0 +1,40 @@
+# The puzzle types. A new type is one entry here plus a file in questions/ (and a label for
+# Skills comes from `name`). Keep `id` fixed once questions use it.
+#
+#   ai_claims: true   the AI-performance rule applies: no percentages and no AI tool names, since
+#                     rates vary and go stale (the same rule as ResearchFables' AI in Research).
+- id: fairness
+  name: Fairness and Bias
+  badge: "⚖️"
+  about: Proxies, unequal error rates, and who the data left out.
+  ai_claims: true
+- id: privacy
+  name: Privacy and Consent
+  badge: "🔒"
+  about: Using data beyond its purpose, re-identification, consent, and confidentiality.
+  ai_claims: true
+- id: accountability
+  name: Accountability
+  badge: "🧭"
+  about: Who answers when an AI errs. "The tool did it" is never the answer.
+  ai_claims: true
+- id: transparency
+  name: Transparency and Disclosure
+  badge: "💬"
+  about: When and how to say AI was used.
+  ai_claims: true
+- id: authorship
+  name: Authorship and Credit
+  badge: "✍️"
+  about: Who earns credit for the work, and who is answerable for it.
+  ai_claims: true
+- id: work-and-people
+  name: Work and People
+  badge: "🤝"
+  about: Automation's effect on jobs and skills. A debate area, so questions ask about the arguments, not the verdict.
+  ai_claims: true
+- id: research-integrity
+  name: Research Integrity
+  badge: "🔬"
+  about: Honest research, fair treatment of the people studied, and conflicts of interest.
+  ai_claims: true
