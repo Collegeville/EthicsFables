@@ -1,0 +1,238 @@
+# Every source a question may cite. A question names sources by `id`.
+#
+#   kind:      statement, guideline, consensus, policy, study, textbook, or course (Mike's own
+#              course material in Corpus, approved by Mike as a source on 2026-11-30)
+#   checked:   the date the link and the claims were last checked (required for policies)
+#   verified:  yes (link works and the claims were read), partial, or no. A reviewed question
+#              cannot cite a source marked no.
+# Recheck every source, especially the AI policies, at least twice a year.
+
+- id: icmje-authorship
+  kind: policy
+  citation: >
+    International Committee of Medical Journal Editors. "Defining the Role of Authors and
+    Contributors." Recommendations, section II.A.
+  url: https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html
+  checked: 2026-12-01
+  verified: yes
+  notes: Four criteria for authorship, all required; contributors who meet fewer are acknowledged.
+
+- id: icmje-ai
+  kind: policy
+  citation: >
+    International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct,
+    Reporting, Editing, and Publication of Scholarly Work in Medical Journals, Section V.A,
+    "Use of AI by Authors." Updated January 2026.
+  url: https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html
+  checked: 2026-11-30
+  verified: yes
+  notes: >
+    The AI material is now its own Section V (use by authors, by reviewers, and editors' role).
+    It says AI tools should not be listed as authors, authors should disclose whether and how
+    they used AI, humans are responsible for the submitted work, and AI output can be incorrect,
+    incomplete, or biased. It does not say the output "sounds authoritative".
+
+- id: icmje-peer-review
+  kind: policy
+  citation: >
+    International Committee of Medical Journal Editors. "Responsibilities in the Submission and
+    Peer-Review Process." Recommendations, section II.C.
+  url: https://www.icmje.org/recommendations/browse/roles-and-responsibilities/responsibilities-in-the-submission-and-peer-peview-process.html
+  checked: 2026-12-01
+  verified: yes
+  notes: Reviewers keep manuscripts confidential and don't retain them; they ask the journal before using AI in a review.
+
+- id: cope-ai-2023
+  kind: policy
+  citation: >
+    Committee on Publication Ethics (COPE). "Authorship and AI tools: COPE position statement."
+    February 2023.
+  url: https://publicationethics.org/cope-position-statements/ai-author
+  checked: 2026-11-30
+  verified: yes
+  notes: >
+    The COPE site refuses automated requests. Mike checked the page in a browser on 2026-11-30:
+    it says AI tools cannot be listed as authors and their use must be disclosed.
+
+- id: wame-ai-2023
+  kind: guideline
+  citation: >
+    Zielinski, C., Winker, M. A., et al., on behalf of the WAME Board. "Chatbots, Generative AI,
+    and Scholarly Manuscripts: WAME Recommendations on Chatbots and Generative Artificial
+    Intelligence in Relation to Scholarly Publications." World Association of Medical Editors,
+    revised May 31, 2023.
+  url: https://wame.org/page3.php?id=106
+  checked: 2026-12-07
+  verified: yes
+  notes: Chatbots can't be authors; disclose use (prompts, date, tool and version for analysis); authors answer for accuracy and plagiarism; editors and reviewers must not breach confidentiality.
+
+- id: ec-ai-living-guidelines
+  kind: guideline
+  citation: >
+    European Commission, Directorate-General for Research and Innovation, ERA Forum. Living
+    Guidelines on the Responsible Use of Generative AI in Research. Fourth version, October 2026.
+  url: https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en
+  checked: 2026-12-07
+  verified: yes
+  notes: Checked against a saved copy of the PDF. Researchers stay responsible; AI is not an author; disclose substantial use; protect unpublished and personal data; don't delegate judgment in review.
+
+- id: ori-misconduct
+  kind: policy
+  citation: U.S. Department of Health and Human Services, Office of Research Integrity. "Definition of Research Misconduct."
+  url: https://ori.hhs.gov/definition-research-misconduct
+  checked: 2026-12-01
+  verified: yes
+  notes: Fabrication, falsification or plagiarism; does not include honest error or differences of opinion.
+
+- id: asa-ethics-2022
+  kind: guideline
+  citation: American Statistical Association. Ethical Guidelines for Statistical Practice. Approved February 1, 2022.
+  url: https://www.amstat.org/your-career/ethical-guidelines-for-statistical-practice
+  checked: 2026-11-30
+  verified: yes
+  notes: Use methodology and data that are valid, relevant and appropriate; accept full responsibility for one's own work; be transparent about assumptions.
+
+# Added 2026-12-01, approved by Mike. Each was read on its page today (title, authors, year and
+# open access checked).
+
+- id: corpus-ai-usage-policy
+  kind: course
+  citation: Heroux, M. A. "AI Usage Policy Development Kit." Corpus, Collegeville, 2026.
+  url: https://collegeville.github.io/Corpus/ai-workflows/ai-usage-policy-development-kit/
+  checked: 2026-11-30
+  verified: yes
+
+# ---------------------------------------------------------------- Textbooks and guides (approved by Mike 2026-11-30)
+
+- id: corpus-ai-assisted-reviewing
+  kind: course
+  citation: Heroux, M. A. "AI-Assisted Reviewing." Corpus, Collegeville, 2026.
+  url: https://collegeville.github.io/Corpus/ai-workflows/ai-assisted-reviewing/
+  checked: 2026-11-30
+  verified: yes
+
+- id: openstax-stats-1-4
+  kind: textbook
+  citation: Illowsky, B., and Dean, S. Introductory Statistics, 2nd ed., section 1.4, "Experimental Design and Ethics." OpenStax, 2023.
+  url: https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics
+  checked: 2026-11-30
+  verified: yes
+  notes: >
+    Read: an observed difference between groups does not prove cause (lurking variables); random
+    assignment spreads lurking variables among the groups, so an experiment can show cause and
+    effect; the power of suggestion; control groups and placebos; blinding. CC BY-NC-SA 4.0.
+
+- id: openintro-stats
+  kind: textbook
+  citation: Diez, D. M., Çetinkaya-Rundel, M., and Barr, C. D. OpenIntro Statistics, 4th ed., chapter 1, "Introduction to Data." OpenIntro, 2019.
+  url: https://www.openintro.org/book/os/
+  checked: 2026-11-30
+  verified: partial
+  notes: >
+    Free, CC BY-SA 3.0. Chapter 1 covers sampling, observational studies and experiments
+    (control, randomization, blinding). Checked through its table of contents and the LibreTexts
+    copy, not the PDF itself.
+
+- id: ioannidis-2005
+  kind: study
+  citation: >
+    Ioannidis, J. P. A. "Why Most Published Research Findings Are False." PLoS Medicine 2(8): e124,
+    2005. Correction published 2022, doi:10.1371/journal.pmed.1004085.
+  url: https://doi.org/10.1371/journal.pmed.0020124
+  checked: 2026-12-07
+  verified: yes
+
+# ---- New for EthicsFables (2026-12-08). Read by Claude where the page allowed automated reading;
+# the ACM Code and the Belmont Report block it, so Mike checks those in a browser before any
+# question citing them is reviewed.
+
+- id: nist-ai-rmf-2023
+  kind: guideline
+  citation: >
+    National Institute of Standards and Technology. "Artificial Intelligence Risk Management
+    Framework (AI RMF 1.0)." NIST AI 100-1, January 2023.
+  url: https://doi.org/10.6028/NIST.AI.100-1
+  doi: 10.6028/NIST.AI.100-1
+  checked: 2026-12-08
+  verified: yes
+  notes: >
+    Read in the PDF (nvlpubs.nist.gov). Section 3: the characteristics of trustworthy AI (valid
+    and reliable; safe; secure and resilient; accountable and transparent; explainable and
+    interpretable; privacy-enhanced; fair with harmful bias managed), tradeoffs among them, and
+    "it is the joint responsibility of all AI actors" to decide whether AI is appropriate. 3.4:
+    accountability presupposes transparency; a transparent system is not necessarily accurate or
+    fair. 3.6: AI can identify individuals by inference; de-identification and aggregation as
+    data-minimizing methods. 3.7: three categories of bias (systemic, computational and
+    statistical, human-cognitive), each of which "can occur in the absence of prejudice,
+    partiality, or discriminatory intent"; systems with mitigated bias are not necessarily fair.
+    Section 5: four functions, GOVERN, MAP, MEASURE, MANAGE; GOVERN is cross-cutting; after
+    GOVERN most users start with MAP; diverse teams and outside views help surface risks. NIST's
+    page says AI RMF 1.0 is being revised; recheck before relying on it after a new version.
+
+- id: oecd-ai-2024
+  kind: statement
+  citation: >
+    OECD. Recommendation of the Council on Artificial Intelligence (the OECD AI Principles),
+    adopted May 2019, updated May 2024.
+  url: https://oecd.ai/en/ai-principles
+  checked: 2026-12-08
+  verified: partial
+  notes: >
+    The page was read: adopted May 2019, updated May 2024, and five values-based principles:
+    inclusive growth, sustainable development and well-being; human rights and democratic values,
+    including fairness and privacy; transparency and explainability; robustness, security and
+    safety; accountability. The page also lists five recommendations for policymakers, among them
+    building human capacity and preparing for labour market transition. The full text of each
+    principle could not be read automatically, so questions rely on these titles only.
+
+- id: acm-code-2018
+  kind: statement
+  citation: >
+    Association for Computing Machinery. "ACM Code of Ethics and Professional Conduct." 2018.
+  url: https://www.acm.org/code-of-ethics
+  verified: no
+  notes: >
+    The page blocks automated reading. Mike: check the principles a question names (for example
+    1.2 Avoid harm, 1.4 Be fair and take action not to discriminate, 1.6 Respect privacy, 1.7
+    Honor confidentiality) in a browser, then set verified: yes with the date.
+
+- id: belmont-1979
+  kind: statement
+  citation: >
+    National Commission for the Protection of Human Subjects of Biomedical and Behavioral
+    Research. "The Belmont Report: Ethical Principles and Guidelines for the Protection of Human
+    Subjects of Research." 1979.
+  url: https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html
+  verified: no
+  notes: >
+    The page blocks automated reading. Mike: check the three principles (respect for persons,
+    beneficence, justice) and their applications (informed consent, assessment of risks and
+    benefits, selection of subjects) in a browser, then set verified: yes with the date.
+
+- id: sweeney-2000
+  kind: study
+  citation: >
+    Sweeney, L. "Simple Demographics Often Identify People Uniquely." Carnegie Mellon University,
+    Data Privacy Working Paper 3, Pittsburgh, 2000.
+  url: https://dataprivacylab.org/projects/identifiability/paper1.pdf
+  checked: 2026-12-08
+  verified: yes
+  notes: >
+    Read in the PDF. Using 1990 U.S. Census data, most of the U.S. population likely had a unique
+    combination of 5-digit ZIP code, gender and date of birth; removing names, addresses and phone
+    numbers is not enough to make data anonymous, because linking (for example, to a purchased
+    voter list holding ZIP, birth date and sex) re-identifies people.
+
+- id: gender-shades-2018
+  kind: study
+  citation: >
+    Buolamwini, J., and Gebru, T. "Gender Shades: Intersectional Accuracy Disparities in
+    Commercial Gender Classification." Proceedings of the 1st Conference on Fairness,
+    Accountability and Transparency, PMLR 81: 77-91, 2018.
+  url: https://proceedings.mlr.press/v81/buolamwini18a.html
+  checked: 2026-12-08
+  verified: yes
+  notes: >
+    The abstract was read: commercial gender classifiers were evaluated by skin type and gender;
+    darker-skinned females were the most misclassified group and lighter-skinned males the
+    least; two benchmark datasets were overwhelmingly lighter-skinned subjects.

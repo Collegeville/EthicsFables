@@ -1,0 +1,149 @@
+# Accountability.
+# Questions with an `origin` came from ResearchFables (moved 2026-12-08, already reviewed by Mike);
+# their wording is unchanged. New questions start as drafts.
+
+- id: acc-001
+  origin: ResearchFables ai-007
+  type: accountability
+  style: assumption-check
+  prompt: "A personal rule such as \"I'll be honest about my AI use\" is a good enough AI policy."
+  choices:
+    - text: "Not quite. A useful policy names specific practices: what you disclose and where, when you won't use AI, how you check its output, what you won't share with it, and the words you'll use to disclose it."
+      best: true
+    - text: "Yes. Honesty covers everything a policy needs."
+    - text: "Yes, as long as your school or workplace has its own policy."
+    - text: "No. The only safe policy is never to use AI at all."
+  research_shows: >
+    Answering every policy question with some version of "I'll be honest" or "I'll be careful"
+    gives a value statement with no practice attached. A personal AI policy answers five
+    questions with specific practices: transparency, boundaries, verification, privacy, and
+    disclosure. It is also worth revisiting as tools and your own judgment change.
+  sources: [corpus-ai-usage-policy]
+  moral: A value becomes a policy when it says what you will actually do.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: acc-002
+  origin: ResearchFables ai-011
+  type: accountability
+  style: assumption-check
+  prompt: "If an AI tool chose the statistical method and it turns out to be wrong, the mistake is the tool's, not yours."
+  choices:
+    - text: "No. The people who do and submit the work remain responsible for it, including the methods a tool chose."
+      best: true
+    - text: "Yes. The tool made the choice."
+    - text: "Yes, as long as you disclosed that you used it."
+    - text: "No, the journal is responsible for catching it."
+  research_shows: >
+    The American Statistical Association's ethical guidelines ask practitioners to accept full
+    responsibility for their own work and to use appropriate methods. The ICMJE Recommendations
+    likewise say humans are responsible for submitted work that used AI-assisted technologies.
+  sources: [asa-ethics-2022, icmje-ai]
+  moral: Disclosure explains how the work was done; it doesn't hand off responsibility.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: acc-003
+  origin: ResearchFables ai-013
+  type: accountability
+  style: assumption-check
+  prompt: "If an AI tool wrote a passage, the author isn't responsible for any plagiarism in it."
+  choices:
+    - text: "No. Authors are responsible for everything they submit, including making sure text produced with an AI tool isn't plagiarized and its sources are properly credited."
+      best: true
+    - text: "Yes. The tool produced the text, so any plagiarism is the tool's."
+    - text: "Yes, as long as the author said an AI tool was used."
+    - text: "No, but only if the plagiarism is more than a few sentences."
+  research_shows: >
+    ICMJE's guidance on AI use says humans are responsible for any submitted material that included
+    the use of AI tools, and that authors should make sure there is no plagiarism in their paper,
+    including in text and images produced by AI, with every source properly attributed.
+  sources: [icmje-ai]
+  moral: Disclosing the tool doesn't hand over the responsibility.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: acc-004
+  origin: ResearchFables ai-023
+  type: accountability
+  style: spot-the-flaw
+  prompt: >
+    Under "Boundaries", a student's personal AI policy says: "I won't overuse AI."
+  choices:
+    - text: "It's too vague to stop anyone in the moment; a boundary should name specific situations where AI won't be used at all."
+      best: true
+    - text: "Nothing: it is a clear rule."
+    - text: "It should ban AI completely instead."
+    - text: "Nothing, because a policy doesn't need boundaries."
+  research_shows: >
+    The Corpus AI Usage Policy Development Kit asks for boundaries as specific situations
+    you can recognize in the moment. It lists boundaries so vague they would never actually
+    stop you, such as "I won't overuse it", as a common pitfall.
+  sources: [corpus-ai-usage-policy]
+  moral: "A boundary you can't recognize won't hold."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: acc-005
+  origin: ResearchFables ai-025
+  type: accountability
+  style: assumption-check
+  prompt: "Once you've written a personal AI policy, you can keep following it as it is."
+  choices:
+    - text: "No. Revisit it as the tools, your work and your own judgment change."
+      best: true
+    - text: "Yes, changing it would be inconsistent."
+    - text: "Yes, as long as it was specific to begin with."
+    - text: "No, write a new one from scratch for every assignment."
+  research_shows: >
+    The Corpus AI Usage Policy Development Kit lists writing the policy once and never
+    revisiting it, as tools, coursework or your own judgment change, as a common pitfall.
+  sources: [corpus-ai-usage-policy]
+  moral: "A policy ages as fast as the tools."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: acc-006
+  origin: ResearchFables ai-031
+  type: accountability
+  style: assumption-check
+  prompt: >
+    When an AI agent carries out a series of research tasks on its own, responsibility for
+    the results passes to the agent.
+  choices:
+    - text: "No. Using an AI agent is never a handover of control or responsibility; researchers set checkpoints and validate the critical decisions themselves."
+      best: true
+    - text: "Yes, that's the point of an agent."
+    - text: "Yes, as long as the agent's steps are logged."
+    - text: "No, responsibility passes to the company that built it."
+  research_shows: >
+    The European Commission's Living Guidelines on the responsible use of generative AI in
+    research say the use of AI agents may never be considered a delegation of control or
+    responsibility. When AI carries out complex tasks autonomously, researchers identify
+    checkpoints so that critical decisions, such as methodological ones, are validated by
+    the researchers.
+  sources: [ec-ai-living-guidelines]
+  moral: "Delegate the task, never the responsibility."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: acc-007
+  origin: ResearchFables stat-048
+  type: accountability
+  style: assumption-check
+  prompt: >
+    Ethical guidelines for statistics apply only to people whose job title is statistician.
+  choices:
+    - text: "No. They apply to anyone who does statistical work, whatever their job title, profession or degree."
+      best: true
+    - text: "Right, other people aren't trained to follow them."
+    - text: "Right, plus anyone who has a statistics degree."
+    - text: "No, they apply only to members of statistical societies."
+  research_shows: >
+    The ASA's Ethical Guidelines define a statistical practitioner as anyone who engages in
+    statistical practice, regardless of job title, profession, level or field of degree. A
+    biologist or an engineer analyzing data carries the same responsibilities.
+  sources: [asa-ethics-2022]
+  moral: "If you do the statistics, the ethics are yours."
+  review: reviewed
+  reviewed_by: MAH

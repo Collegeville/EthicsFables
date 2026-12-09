@@ -1,0 +1,16 @@
+{
+  "color": "#155e75",
+  "accent": "#f5c542",
+  "out": "icons",
+  "alt": "EthicsFables icon: a balance scale with two gold pans",
+  "symbol": [
+    { "rect": [0.48, 0.2, 0.04, 0.56], "fill": "paper" },
+    { "circle": [0.5, 0.2, 0.045], "fill": "accent" },
+    { "rect": [0.18, 0.28, 0.64, 0.035], "fill": "paper" },
+    { "rect": [0.215, 0.31, 0.012, 0.24], "fill": "soft" },
+    { "rect": [0.773, 0.31, 0.012, 0.24], "fill": "soft" },
+    { "poly": [[0.12, 0.55], [0.32, 0.55], [0.28, 0.62], [0.16, 0.62]], "fill": "accent" },
+    { "poly": [[0.68, 0.55], [0.88, 0.55], [0.84, 0.62], [0.72, 0.62]], "fill": "accent" },
+    { "rect": [0.34, 0.76, 0.32, 0.06], "fill": "paper" }
+  ]
+}

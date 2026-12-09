@@ -1,0 +1,138 @@
+# Privacy and Consent.
+# Questions with an `origin` came from ResearchFables (moved 2026-12-08, already reviewed by Mike);
+# their wording is unchanged. New questions start as drafts.
+
+- id: pri-001
+  origin: ResearchFables ai-021
+  type: privacy
+  style: scene
+  prompt: >
+    You have been asked to review a manuscript for a journal, and you'd like an AI tool to help you
+    summarize it and draft your comments.
+  choices:
+    - text: "Check the journal's policy and ask the editor for permission first, since uploading a confidential manuscript to an AI tool may break that confidentiality."
+      best: true
+    - text: "Go ahead, since the review will still be yours."
+    - text: "Go ahead, as long as you mention it in the review."
+    - text: "Go ahead, but remove the authors' names first."
+  research_shows: >
+    ICMJE's recommendations say reviewers must ask the journal for permission before using AI
+    tools to help with a review, and should be aware that AI tools can break the confidentiality of
+    the manuscript. They also note that AI output can be incorrect, incomplete or biased.
+  sources: [icmje-peer-review]
+  moral: Ask before a confidential manuscript goes anywhere, including into a tool.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: pri-002
+  origin: ResearchFables ai-024
+  type: privacy
+  style: assumption-check
+  prompt: >
+    A personal AI policy needs to say how you'll disclose AI use, but not what you'll paste
+    into an AI tool.
+  choices:
+    - text: "No. A complete policy also says what you will and won't share with a tool, and why."
+      best: true
+    - text: "Right, what goes into a tool stays private anyway."
+    - text: "Right, only the finished work matters."
+    - text: "No, but only for work documents."
+  research_shows: >
+    One of the five questions in the Corpus AI Usage Policy Development Kit is about
+    privacy: what data-protection practices you'll follow, including what you will and won't
+    paste into a tool, and why.
+  sources: [corpus-ai-usage-policy]
+  moral: "Decide what goes in before you type."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: pri-003
+  origin: ResearchFables ai-034
+  type: privacy
+  style: scene
+  prompt: >
+    You want an AI tool to help sort interview transcripts that include participants' names
+    and personal details.
+  choices:
+    - text: "Don't upload them to an external AI tool unless the participants have consented and there's a clear purpose; remove or protect the personal data first."
+      best: true
+    - text: "Upload them; the tool is only sorting text."
+    - text: "Upload them, but delete the chat afterwards."
+    - text: "Upload them if the tool is popular and widely trusted."
+  research_shows: >
+    The European Commission's living guidelines say researchers should not give third
+    parties' personal data to external generative AI systems unless the individuals have
+    given consent and there is a clear goal for using the data, in line with data-protection
+    rules. They also note that uploaded input may be used for other purposes, such as
+    training future models.
+  sources: [ec-ai-living-guidelines]
+  moral: "Other people's data isn't yours to upload."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: pri-004
+  origin: ResearchFables fair-034
+  type: privacy
+  style: scene
+  prompt: >
+    A study of a new exercise program carries a small risk of injury. The researcher worries
+    that explaining the risk will put people off joining.
+  choices:
+    - text: "Explain the risk clearly anyway: participants must give informed consent."
+      best: true
+    - text: "Leave it out, since the risk is small."
+    - text: "Mention it only to people who ask."
+    - text: "Explain it once the study is over."
+  research_shows: >
+    OpenStax's Introductory Statistics says participants must give informed consent, which
+    means the risks of participation must be clearly explained to the subjects of the study.
+  sources: [openstax-stats-1-4]
+  moral: "People can only agree to risks they know about."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: pri-005
+  origin: ResearchFables stat-019
+  type: privacy
+  style: scene
+  prompt: >
+    You are given a dataset of patient records for a class project. It includes names, birth dates
+    and addresses, which your analysis doesn't need.
+  choices:
+    - text: "Protect the people in the data: work without the identifying details you don't need, keep the data secure, and follow the rules you were given for using it."
+      best: true
+    - text: "Use it as it is, since it was given to you."
+    - text: "Share it with classmates so everyone can check your work."
+    - text: "Post a few example records in your report to show what the data look like."
+  research_shows: >
+    The ASA's Ethical Guidelines for Statistical Practice ask practitioners to protect the privacy
+    and confidentiality of the people whose data they use, and to follow the conditions under which
+    the data were provided. Removing details the analysis doesn't need is one simple way to lower
+    the risk.
+  sources: [asa-ethics-2022]
+  moral: The people in the data are still people.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: pri-006
+  origin: ResearchFables stat-021
+  type: privacy
+  style: scene
+  prompt: >
+    You want to study how often people visit their doctor, and you are offered a large dataset
+    that an insurance company collected for billing.
+  choices:
+    - text: "Find out how and why the data were collected, check whether they fit your question, and report the limits that come from their original purpose."
+      best: true
+    - text: "Use it, since a large dataset is always reliable."
+    - text: "Use it, and leave out any mention of where it came from."
+    - text: "Refuse it, since data collected for another purpose can never be used."
+  research_shows: >
+    The ASA's ethical guidelines ask practitioners to communicate where their data came from and
+    how fit they are for the use at hand, and to be open about assumptions and limitations. Data
+    gathered for billing, for example, may leave out visits that weren't billed or people without
+    that insurance.
+  sources: [asa-ethics-2022]
+  moral: Ask what the data were collected for before asking them something new.
+  review: reviewed
+  reviewed_by: MAH

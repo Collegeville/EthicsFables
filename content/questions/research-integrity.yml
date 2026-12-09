@@ -1,0 +1,304 @@
+# Research Integrity.
+# Questions with an `origin` came from ResearchFables (moved 2026-12-08, already reviewed by Mike);
+# their wording is unchanged. New questions start as drafts.
+
+- id: int-001
+  origin: ResearchFables fair-023
+  type: research-integrity
+  style: assumption-check
+  prompt: "An honest mistake in an analysis counts as research misconduct."
+  choices:
+    - text: "No. Research misconduct means fabrication, falsification or plagiarism; honest errors and honest differences of opinion are not misconduct, though they should still be corrected."
+      best: true
+    - text: "Yes. Any error in published research is misconduct."
+    - text: "Yes, if the error changes the conclusion."
+    - text: "No, so there's no need to correct it."
+  research_shows: >
+    The U.S. Office of Research Integrity defines research misconduct as fabrication, falsification
+    or plagiarism in proposing, performing, reviewing or reporting research. The definition says
+    it does not include honest error or differences of opinion.
+  sources: [ori-misconduct]
+  moral: Mistakes need correcting; misconduct is something else.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: int-002
+  origin: ResearchFables fair-024
+  type: research-integrity
+  style: scene
+  prompt: >
+    A few data points don't fit the result a researcher expected, so they quietly leave them out of
+    the analysis and don't mention it.
+  choices:
+    - text: "Leaving out data so the results look a certain way, without saying so, is falsification; any exclusion needs a stated reason and should be reported."
+      best: true
+    - text: "Fine, since outliers are usually errors."
+    - text: "Fine, as long as the remaining data are real."
+    - text: "Fine, if fewer than a few points are dropped."
+  research_shows: >
+    The Office of Research Integrity defines falsification as manipulating research materials,
+    equipment or processes, or changing or omitting data or results, so that the research isn't
+    accurately represented. Excluding data can be legitimate, but only for stated reasons that are
+    reported.
+  sources: [ori-misconduct]
+  moral: Leaving data out silently changes the record.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: int-003
+  origin: ResearchFables fair-025
+  type: research-integrity
+  style: assumption-check
+  prompt: "Using someone else's idea without credit isn't plagiarism if you put it in your own words."
+  choices:
+    - text: "No. Plagiarism includes taking another person's ideas, processes or results without credit, not just their words."
+      best: true
+    - text: "Yes. Plagiarism is only about copying words."
+    - text: "Yes, if the idea was never published."
+    - text: "No, but only if the idea is patented."
+  research_shows: >
+    The Office of Research Integrity defines plagiarism as appropriating another person's ideas,
+    processes, results or words without giving appropriate credit. Rewording an idea doesn't make it
+    yours.
+  sources: [ori-misconduct]
+  moral: Credit the idea, not just the sentence.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: int-004
+  origin: ResearchFables fair-026
+  type: research-integrity
+  style: scene
+  prompt: >
+    Some survey forms came back with questions left blank. To make the dataset look complete, a
+    research assistant fills in the blanks with answers that seem likely.
+  choices:
+    - text: "Making up answers is fabrication; record the blanks as missing and handle them by a stated, reported method."
+      best: true
+    - text: "Fine, since the answers are probably right."
+    - text: "Fine, as long as only a few are filled in."
+    - text: "Fine, if the assistant is careful."
+  research_shows: >
+    The Office of Research Integrity defines fabrication as making up data or results and
+    recording or reporting them. Missing data can be handled honestly, but only by methods that are
+    stated and reported, never by inventing answers.
+  sources: [ori-misconduct]
+  moral: A blank is data too; an invented answer isn't.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: int-005
+  origin: ResearchFables fair-027
+  type: research-integrity
+  style: assumption-check
+  prompt: "Research misconduct only matters once a paper is published."
+  choices:
+    - text: "No. Misconduct covers proposing, performing and reviewing research as well as reporting it, so it includes grant proposals and peer reviews."
+      best: true
+    - text: "Yes. Unpublished work doesn't count."
+    - text: "Yes, unless the work is funded by the government."
+    - text: "No, but only for experiments, not proposals."
+  research_shows: >
+    The Office of Research Integrity defines research misconduct as fabrication, falsification or
+    plagiarism in proposing, performing or reviewing research, or in reporting research results.
+    Copying ideas in a grant proposal or a review counts too.
+  sources: [ori-misconduct]
+  moral: Integrity applies at every stage, not just publication.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: int-006
+  origin: ResearchFables fair-029
+  type: research-integrity
+  style: spot-the-flaw
+  prompt: >
+    A researcher edits an image of an experiment's results to remove a band that didn't fit
+    the expected pattern, then publishes the edited image.
+  choices:
+    - text: "This is falsification: changing or omitting results so that the published record doesn't show what really happened."
+      best: true
+    - text: "Nothing: editing an image is just presentation."
+    - text: "It's only wrong if the band turns out to matter."
+    - text: "It's only wrong if someone else made the original image."
+  research_shows: >
+    The Office of Research Integrity defines falsification as manipulating research
+    materials, equipment or processes, or changing or omitting data or results such that the
+    research is not accurately represented in the research record.
+  sources: [ori-misconduct]
+  moral: "Tidy the picture, not the truth."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: int-007
+  origin: ResearchFables fair-030
+  type: research-integrity
+  style: assumption-check
+  prompt: >
+    If you disagree with how a colleague interpreted their data, that's research misconduct
+    you should report.
+  choices:
+    - text: "No. Research misconduct means fabrication, falsification or plagiarism; it doesn't include honest error or differences of opinion."
+      best: true
+    - text: "Yes, any wrong interpretation is misconduct."
+    - text: "Yes, if you are senior to them."
+    - text: "No, because misconduct only covers plagiarism."
+  research_shows: >
+    The Office of Research Integrity defines research misconduct as fabrication,
+    falsification or plagiarism, and says it does not include honest error or differences of
+    opinion.
+  sources: [ori-misconduct]
+  moral: "Disagreement is science, not misconduct."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: int-008
+  origin: ResearchFables fair-035
+  type: research-integrity
+  style: assumption-check
+  prompt: >
+    A researcher who is confident a study on people is harmless can start it without anyone
+    else reviewing the plan.
+  choices:
+    - text: "No. Institutions set up review boards (IRBs) to oversee research on people, and planned studies must be approved by them in advance."
+      best: true
+    - text: "Yes, the researcher knows the study best."
+    - text: "Yes, review is needed only after something goes wrong."
+    - text: "No, but only drug trials need review."
+  research_shows: >
+    OpenStax's Introductory Statistics explains that research institutions set up oversight
+    committees called Institutional Review Boards (IRBs), and that all planned studies must
+    be approved in advance by the IRB.
+  sources: [openstax-stats-1-4]
+  moral: "Confidence isn't approval."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: int-009
+  origin: ResearchFables fair-038
+  type: research-integrity
+  style: scene
+  prompt: >
+    A trial of a knee operation is considering giving its control group a sham surgery,
+    which carries some risk but no real treatment.
+  choices:
+    - text: "Weigh it honestly: a sham adds risk for volunteers, but without one, a costly treatment that does nothing might spread. Neither choice fully protects everyone."
+      best: true
+    - text: "Always use the sham: the science comes first."
+    - text: "Never use a sham: any added risk is unacceptable."
+    - text: "Use it, but don't tell the volunteers it might be a sham."
+  research_shows: >
+    OpenIntro Statistics discusses sham surgeries as placebos. A sham creates additional
+    risk, while withholding a treatment only maintains a person's risk. But without shams, a
+    costly treatment with no real effect might be promoted, diverting resources from
+    treatments known to help. It calls this a difficult situation where both volunteers and
+    future patients can't be perfectly protected.
+  sources: [openintro-stats]
+  moral: "Some ethics questions have costs on both sides."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: int-010
+  origin: ResearchFables fair-039
+  type: research-integrity
+  style: assumption-check
+  prompt: "Only financial conflicts of interest can bias research."
+  choices:
+    - text: "No. Belief in a theory, commitment to one's own earlier findings, and career pressures such as promotion can also bias results and interpretations."
+      best: true
+    - text: "Yes, other interests don't affect results."
+    - text: "Yes, as long as the funding is disclosed."
+    - text: "No, but non-financial bias is too rare to matter."
+  research_shows: >
+    Ioannidis's fifth corollary is that the greater the financial and other interests and
+    prejudices in a field, the less likely its findings are to be true. He notes that
+    prejudice need not have financial roots: scientists may be biased by belief in a theory
+    or commitment to their own findings, and studies done mainly to earn promotion or tenure
+    can also lead to distorted results and interpretations.
+  sources: [ioannidis-2005]
+  moral: "Not every conflict of interest involves money."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: int-011
+  origin: ResearchFables rev-012
+  type: research-integrity
+  style: scene
+  prompt: >
+    You are reviewing a manuscript for a journal and would like a colleague's opinion on one of its
+    methods. You are thinking of emailing them the manuscript.
+  choices:
+    - text: "Keep the manuscript confidential: don't send it, and if you need another opinion, ask the editor how to get one."
+      best: true
+    - text: "Send it, since your colleague is trustworthy."
+    - text: "Send only the methods section, since that isn't the whole paper."
+    - text: "Send it, and ask your colleague to delete it afterward."
+  research_shows: >
+    ICMJE's recommendations say reviewers should keep manuscripts, and the information they
+    contain, strictly confidential. The editor manages the review, so the editor is the person to
+    ask about involving anyone else.
+  sources: [icmje-peer-review]
+  moral: A manuscript under review isn't yours to share.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: int-012
+  origin: ResearchFables rev-013
+  type: research-integrity
+  style: assumption-check
+  prompt: "After finishing a review, it's fine to keep a copy of the manuscript and use its ideas in your own work."
+  choices:
+    - text: "No. Reviewers should not keep manuscripts after the review, or use what they learned from them before the work is published."
+      best: true
+    - text: "Yes. Anything you read is fair to use."
+    - text: "Yes, if you cite it as \"unpublished\"."
+    - text: "No, but keeping a copy for reference is fine."
+  research_shows: >
+    ICMJE's recommendations say reviewers must not retain the manuscript for their own use, and
+    should not make use of the knowledge they gained from it before it is published.
+  sources: [icmje-peer-review]
+  moral: What you learn as a reviewer stays in the review.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: int-013
+  origin: ResearchFables stat-014
+  type: research-integrity
+  style: scene
+  prompt: >
+    Your manager is keen to launch a new product and asks you to keep reworking the analysis of a
+    trial until it shows the product is better.
+  choices:
+    - text: "Explain that you will use the analysis that fits the question, report what the data show, and document what you did, whichever way the result goes."
+      best: true
+    - text: "Keep reworking it, since your manager is responsible for the decision."
+    - text: "Report the most favorable result, but add a footnote."
+    - text: "Quietly drop the data that don't support the product."
+  research_shows: >
+    The ASA's Ethical Guidelines for Statistical Practice ask practitioners to use methods suited
+    to the question, to avoid working toward a predetermined result, and to report findings with
+    their limits honestly. They also ask organizations that employ statisticians to accept that a
+    valid study's results can't be guaranteed to match what the people paying for it hoped for.
+  sources: [asa-ethics-2022]
+  moral: An analysis answers the question; it doesn't argue for an answer chosen in advance.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: int-014
+  origin: ResearchFables stat-020
+  type: research-integrity
+  style: assumption-check
+  prompt: "If you are paid by the company whose product you are analyzing, there's no need to mention it, as long as your analysis is honest."
+  choices:
+    - text: "No. Conflicts of interest should be disclosed, so readers can weigh the work knowing about them."
+      best: true
+    - text: "Yes. Honest work speaks for itself."
+    - text: "Yes, unless the payment is large."
+    - text: "No. Anyone paid by the company must refuse the work."
+  research_shows: >
+    The ASA's ethical guidelines ask practitioners to disclose conflicts of interest, financial
+    and otherwise, that could affect their work or how it is perceived. Disclosure doesn't mean
+    the work is wrong; it lets readers judge it with the full picture.
+  sources: [asa-ethics-2022]
+  moral: Disclose the interest; let the work stand next to it.
+  review: reviewed
+  reviewed_by: MAH
