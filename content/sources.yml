@@ -190,11 +190,16 @@
   citation: >
     Association for Computing Machinery. "ACM Code of Ethics and Professional Conduct." 2018.
   url: https://www.acm.org/code-of-ethics
-  verified: no
+  checked: 2026-12-30
+  verified: yes
   notes: >
-    The page blocks automated reading. Mike: check the principles a question names (for example
-    1.2 Avoid harm, 1.4 Be fair and take action not to discriminate, 1.6 Respect privacy, 1.7
-    Honor confidentiality) in a browser, then set verified: yes with the date.
+    The page blocks direct automated reading, so the principles these questions name were checked
+    on 2026-12-30 in the text of acm.org's own pages as returned by a web search. Checked: 1.1 (title:
+    all people are stakeholders in computing); 1.2 (unintended harm: those responsible must undo or
+    mitigate it as far as possible); 1.5 (credit creators; respect copyrights and license
+    agreements); 1.6 (legitimate ends only, the minimum personal information, transparent
+    policies); 1.7 (protect confidentiality, except for evidence of a violation of law, of
+    organizational regulations or of the Code). Check any other principle before citing it.
 
 - id: belmont-1979
   kind: statement

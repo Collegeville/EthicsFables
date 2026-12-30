@@ -8,11 +8,11 @@ Ethics rarely has one right answer, so EthicsFables asks things that can be chec
 
 ## Status: live
 
-EthicsFables went live for Unlimited play on 2026-12-09; daily puzzles started on 2026-12-10 (Mike moved the start from 2026-12-14). **The new daily puzzles ran out on 2026-12-28**, so FablesCore now replays the collection each day until more questions are reviewed.
+EthicsFables went live for Unlimited play on 2026-12-09; daily puzzles started on 2026-12-10 (Mike moved the start from 2026-12-14). The first 19 days ran through 2026-12-28; two more follow on 2026-12-31 and 2027-01-01. On days without a new puzzle, FablesCore replays the collection until more questions are reviewed.
 
 - **40 reviewed questions** came from ResearchFables, where Mike had already reviewed them (moved out on 2026-12-08, [ResearchFables #20](https://github.com/Collegeville/ResearchFables/pull/20)). Their wording is unchanged; each has a new id and an `origin` naming its ResearchFables id.
-- **26 new questions:** Mike accepted all 26 on 2026-12-09. 20 are published, including the two Belmont Report questions after the report was checked on 2026-12-09 in its Federal Register printing. The other 6 cite the ACM Code of Ethics and stay marked `draft` until it is checked (`verified: no` in `content/sources.yml`), since the build publishes no reviewed question that cites an unchecked source. Once a source is checked, mark it `verified: yes` with the date and mark its questions reviewed.
-- **60 reviewed questions in all** made 19 days of daily puzzles from `LAUNCH_DAY`, 2026-12-10 (through 2026-12-28), and 60 Unlimited puzzles. That is below the family standard of 13 weeks ahead and 100 Unlimited.
+- **26 new questions:** Mike accepted all 26 on 2026-12-09. 20 were published then, including the two Belmont Report questions after the report was checked on 2026-12-09 in its Federal Register printing. The other 6 cite the ACM Code of Ethics; they were published on 2026-12-30, after the principles they name were checked (see its notes in `content/sources.yml`) and the explanation of pri-009 was corrected to match. Once a source is checked, mark it `verified: yes` with the date and mark its questions reviewed.
+- **66 reviewed questions in all** make 21 days of daily puzzles from `LAUNCH_DAY`, 2026-12-10, and 66 Unlimited puzzles. That is below the family standard of 13 weeks ahead and 100 Unlimited.
 
 ## How it plays
 

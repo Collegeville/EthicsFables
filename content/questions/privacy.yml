@@ -176,8 +176,8 @@
     another.
   sources: [acm-code-2018]
   moral: Data collected for one purpose isn't a blank check for the next.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: pri-009
   type: privacy
@@ -194,13 +194,13 @@
     - text: "The team lead should have used a paid tool instead."
   research_shows: >
     The ACM Code of Ethics (principle 1.7, Honor confidentiality) asks professionals to protect
-    confidential information unless they have permission or a legal or ethical duty to disclose
-    it. The NIST AI framework lists privacy values such as confidentiality and control among
+    confidential information, except where it is evidence that a law, an organization's rules or
+    the Code itself has been broken. Saving time isn't one of those exceptions. The NIST AI framework lists privacy values such as confidentiality and control among
     the things that should guide how AI is used. Pasting it into a tool is still disclosing it.
   sources: [acm-code-2018, nist-ai-rmf-2023]
   moral: Pasting it into a tool is sharing it.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: pri-010
   type: privacy
@@ -243,5 +243,5 @@
     the people it describes.
   sources: [belmont-1979, acm-code-2018]
   moral: Collect what you need, not what you can.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

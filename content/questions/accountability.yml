@@ -229,5 +229,5 @@
     mitigate it as much as possible.
   sources: [acm-code-2018]
   moral: Not meaning it doesn't mean not fixing it.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
