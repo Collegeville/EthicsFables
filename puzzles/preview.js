@@ -1885,7 +1885,7 @@ window.ETHICSFABLES_PREVIEW = {
      ],
      "answer": 1,
      "maxAttempts": 2,
-     "researchShows": "The ACM Code of Ethics (principle 1.7, Honor confidentiality) asks professionals to protect confidential information unless they have permission or a legal or ethical duty to disclose it. The NIST AI framework lists privacy values such as confidentiality and control among the things that should guide how AI is used. Pasting it into a tool is still disclosing it.",
+     "researchShows": "The ACM Code of Ethics (principle 1.7, Honor confidentiality) asks professionals to protect confidential information, except where it is evidence that a law, an organization's rules or the Code itself has been broken. Saving time isn't one of those exceptions. The NIST AI framework lists privacy values such as confidentiality and control among the things that should guide how AI is used. Pasting it into a tool is still disclosing it.",
      "sources": [
       {
        "id": "acm-code-2018",
@@ -1899,7 +1899,7 @@ window.ETHICSFABLES_PREVIEW = {
       }
      ],
      "moral": "Pasting it into a tool is sharing it.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "ef-d-0018b",
@@ -1959,7 +1959,7 @@ window.ETHICSFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "ef-d-0019",
@@ -2092,7 +2092,7 @@ window.ETHICSFABLES_PREVIEW = {
       }
      ],
      "moral": "Not meaning it doesn't mean not fixing it.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "ef-d-0020b",
@@ -2153,7 +2153,7 @@ window.ETHICSFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "ef-d-0021",
@@ -2195,7 +2195,7 @@ window.ETHICSFABLES_PREVIEW = {
       }
      ],
      "moral": "Collect what you need, not what you can.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "ef-d-0021b",
@@ -2256,7 +2256,7 @@ window.ETHICSFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   }
  ],
  "unlimited": [
@@ -3790,8 +3790,8 @@ window.ETHICSFABLES_PREVIEW = {
     }
    ],
    "moral": "Not meaning it doesn't mean not fixing it.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "ef-u-aut-009",
@@ -3824,8 +3824,8 @@ window.ETHICSFABLES_PREVIEW = {
     }
    ],
    "moral": "Free to use isn't free of credit.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "ef-u-aut-010",
@@ -4207,8 +4207,8 @@ window.ETHICSFABLES_PREVIEW = {
     }
    ],
    "moral": "Data collected for one purpose isn't a blank check for the next.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "ef-u-pri-009",
@@ -4232,7 +4232,7 @@ window.ETHICSFABLES_PREVIEW = {
    ],
    "answer": 1,
    "maxAttempts": 2,
-   "researchShows": "The ACM Code of Ethics (principle 1.7, Honor confidentiality) asks professionals to protect confidential information unless they have permission or a legal or ethical duty to disclose it. The NIST AI framework lists privacy values such as confidentiality and control among the things that should guide how AI is used. Pasting it into a tool is still disclosing it.",
+   "researchShows": "The ACM Code of Ethics (principle 1.7, Honor confidentiality) asks professionals to protect confidential information, except where it is evidence that a law, an organization's rules or the Code itself has been broken. Saving time isn't one of those exceptions. The NIST AI framework lists privacy values such as confidentiality and control among the things that should guide how AI is used. Pasting it into a tool is still disclosing it.",
    "sources": [
     {
      "id": "acm-code-2018",
@@ -4246,8 +4246,8 @@ window.ETHICSFABLES_PREVIEW = {
     }
    ],
    "moral": "Pasting it into a tool is sharing it.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "ef-u-pri-010",
@@ -4319,8 +4319,8 @@ window.ETHICSFABLES_PREVIEW = {
     }
    ],
    "moral": "Collect what you need, not what you can.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "ef-u-tra-006",
@@ -4531,8 +4531,8 @@ window.ETHICSFABLES_PREVIEW = {
     }
    ],
    "moral": "The people a system acts on belong in the room.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "ef-u-wrk-003",

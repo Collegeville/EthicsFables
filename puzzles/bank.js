@@ -1988,6 +1988,275 @@ window.ETHICSFABLES_BANK = {
     }
    ],
    "puzzleVersion": 1
+  },
+  {
+   "id": "ef-d-0020",
+   "serial": 20,
+   "date": "2026-12-31",
+   "difficulty": 4,
+   "capstone": false,
+   "level": 4,
+   "parts": [
+    {
+     "id": "ef-d-0020a",
+     "qid": "pri-008",
+     "kind": "choice",
+     "type": "privacy",
+     "style": "scene",
+     "label": "Privacy and Consent",
+     "lead": "The situation",
+     "prompt": "Your team has a large set of customer support chats, collected to resolve complaints. A manager suggests using them to train a marketing model.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "First check whether that use fits why the chats were collected and what customers were told, and get approval before reusing them.",
+      "Delete the chats, since any reuse is forbidden.",
+      "Go ahead. The company already has the data.",
+      "Go ahead, as long as the model is only used internally."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The ACM Code of Ethics (principle 1.6, Respect privacy) asks computing professionals to use personal information only for legitimate ends, to collect only what is needed, and to be open about how data is used. Data gathered for one purpose isn't automatically fair game for another.",
+     "sources": [
+      {
+       "id": "acm-code-2018",
+       "citation": "Association for Computing Machinery. \"ACM Code of Ethics and Professional Conduct.\" 2018.",
+       "url": "https://www.acm.org/code-of-ethics"
+      }
+     ],
+     "moral": "Data collected for one purpose isn't a blank check for the next.",
+     "review": "reviewed"
+    },
+    {
+     "id": "ef-d-0020b",
+     "qid": "acc-011",
+     "kind": "choice",
+     "type": "accountability",
+     "style": "assumption-check",
+     "label": "Accountability",
+     "lead": "Common belief",
+     "prompt": "If your software caused harm you never intended, you have no obligation to do anything about it.",
+     "ask": "Which statement matches what the codes and standards say?",
+     "choices": [
+      "Yes, as long as the software met its specification.",
+      "No. When harm is unintended, those responsible are still obliged to undo or reduce it as much as they can.",
+      "Yes. Only intended harm creates an obligation.",
+      "No. You must pay for any harm, whatever its cause."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The ACM Code of Ethics (principle 1.2, Avoid harm) recognizes that well-intended actions can lead to harm, and says that when harm is unintended, those responsible are obliged to undo or mitigate it as much as possible.",
+     "sources": [
+      {
+       "id": "acm-code-2018",
+       "citation": "Association for Computing Machinery. \"ACM Code of Ethics and Professional Conduct.\" 2018.",
+       "url": "https://www.acm.org/code-of-ethics"
+      }
+     ],
+     "moral": "Not meaning it doesn't mean not fixing it.",
+     "review": "reviewed"
+    },
+    {
+     "id": "ef-d-0020c",
+     "qid": "aut-009",
+     "kind": "choice",
+     "type": "authorship",
+     "style": "scene",
+     "label": "Authorship and Credit",
+     "lead": "The situation",
+     "prompt": "You build a product using an open-source library. To keep the code tidy, a teammate suggests deleting the library's license notice and credits.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Delete them. Open-source code is free to use however you like.",
+      "Stop using all open-source code.",
+      "Keep the license and credits, and follow the license's terms.",
+      "Delete them, as long as the product is free."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The ACM Code of Ethics (principle 1.5) asks professionals to respect the work required to produce new ideas, inventions, creative works and computing artifacts, credit the creators, and honor copyrights, licenses and other ways of protecting authors' work.",
+     "sources": [
+      {
+       "id": "acm-code-2018",
+       "citation": "Association for Computing Machinery. \"ACM Code of Ethics and Professional Conduct.\" 2018.",
+       "url": "https://www.acm.org/code-of-ethics"
+      }
+     ],
+     "moral": "Free to use isn't free of credit.",
+     "review": "reviewed"
+    },
+    {
+     "id": "ef-d-0020d",
+     "qid": "wrk-002",
+     "kind": "choice",
+     "type": "work-and-people",
+     "style": "spot-the-flaw",
+     "label": "Work and People",
+     "lead": "The case",
+     "prompt": "A company plans to automate shift scheduling for its warehouse. To shape the system, the project team gathers input from managers and from customers who want faster deliveries.",
+     "ask": "Who is most clearly missing?",
+     "choices": [
+      "No one. Managers already speak for their staff.",
+      "The software vendor's sales team.",
+      "The warehouse workers whose schedules and jobs the system will change.",
+      "The company's competitors."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The ACM Code of Ethics opens by asking computing professionals to contribute to society and to human well-being, acknowledging that all people are stakeholders in computing. The NIST AI framework adds that views from a broad set of interested parties help identify risks and impacts. The people a system acts on are stakeholders, whether or not they asked for it.",
+     "sources": [
+      {
+       "id": "acm-code-2018",
+       "citation": "Association for Computing Machinery. \"ACM Code of Ethics and Professional Conduct.\" 2018.",
+       "url": "https://www.acm.org/code-of-ethics"
+      },
+      {
+       "id": "nist-ai-rmf-2023",
+       "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+       "url": "https://doi.org/10.6028/NIST.AI.100-1"
+      }
+     ],
+     "moral": "The people a system acts on belong in the room.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-d-0021",
+   "serial": 21,
+   "date": "2027-01-01",
+   "difficulty": 5,
+   "capstone": false,
+   "level": 5,
+   "parts": [
+    {
+     "id": "ef-d-0021a",
+     "qid": "int-015",
+     "kind": "choice",
+     "type": "research-integrity",
+     "style": "scene",
+     "label": "Research Integrity",
+     "lead": "The situation",
+     "prompt": "A team testing a new AI health app enrolls only patients at a free clinic, because they're easy to recruit. If it works, the app will be sold mainly to people with good insurance.",
+     "ask": "Which principle of research ethics does this most directly concern?",
+     "choices": [
+      "Beneficence: the app must work well.",
+      "Justice: the burdens of research and its benefits should be shared fairly.",
+      "Respect for persons: participants must be able to read the consent form.",
+      "None. Recruiting whoever is easiest is standard practice."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The Belmont Report names three principles: respect for persons, beneficence and justice. Justice asks who bears the burdens of research and who receives its benefits, and warns against selecting participants because they are easily available or in a compromised position when the benefits will go to others.",
+     "sources": [
+      {
+       "id": "belmont-1979",
+       "citation": "National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research. \"The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research.\" 1979.",
+       "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html"
+      }
+     ],
+     "moral": "Ask who carries the risk, and who gets the benefit.",
+     "review": "reviewed"
+    },
+    {
+     "id": "ef-d-0021b",
+     "qid": "pri-009",
+     "kind": "choice",
+     "type": "privacy",
+     "style": "spot-the-flaw",
+     "label": "Privacy and Consent",
+     "lead": "The case",
+     "prompt": "To save time, a team lead pastes a spreadsheet of coworkers' performance reviews into a public AI tool and asks for a summary of each person.",
+     "ask": "What is the main problem?",
+     "choices": [
+      "The team lead should have used a paid tool instead.",
+      "Confidential information about other people went to an outside service without their consent or the employer's permission.",
+      "The summary might be too short.",
+      "Nothing, as long as the summaries are accurate."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The ACM Code of Ethics (principle 1.7, Honor confidentiality) asks professionals to protect confidential information, except where it is evidence that a law, an organization's rules or the Code itself has been broken. Saving time isn't one of those exceptions. The NIST AI framework lists privacy values such as confidentiality and control among the things that should guide how AI is used. Pasting it into a tool is still disclosing it.",
+     "sources": [
+      {
+       "id": "acm-code-2018",
+       "citation": "Association for Computing Machinery. \"ACM Code of Ethics and Professional Conduct.\" 2018.",
+       "url": "https://www.acm.org/code-of-ethics"
+      },
+      {
+       "id": "nist-ai-rmf-2023",
+       "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+       "url": "https://doi.org/10.6028/NIST.AI.100-1"
+      }
+     ],
+     "moral": "Pasting it into a tool is sharing it.",
+     "review": "reviewed"
+    },
+    {
+     "id": "ef-d-0021c",
+     "qid": "pri-010",
+     "kind": "choice",
+     "type": "privacy",
+     "style": "assumption-check",
+     "label": "Privacy and Consent",
+     "lead": "Common belief",
+     "prompt": "If people sign up for a study, informed consent is taken care of.",
+     "ask": "Which statement matches what the codes and standards say?",
+     "choices": [
+      "Yes, if the form is long enough to cover everything.",
+      "Yes. Signing up shows they agreed.",
+      "No. Consent also needs the right information, real understanding of it, and a free choice without pressure.",
+      "No. Consent is only needed for medical studies."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The Belmont Report sets out informed consent as three elements: information (what people need to decide), comprehension (presented so they can understand it), and voluntariness (free of coercion and undue influence). A signature without understanding or a free choice isn't informed consent.",
+     "sources": [
+      {
+       "id": "belmont-1979",
+       "citation": "National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research. \"The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research.\" 1979.",
+       "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html"
+      }
+     ],
+     "moral": "Consent is understanding and free choice, not just a signature.",
+     "review": "reviewed"
+    },
+    {
+     "id": "ef-d-0021d",
+     "qid": "pri-011",
+     "kind": "choice",
+     "type": "privacy",
+     "style": "spot-the-flaw",
+     "label": "Privacy and Consent",
+     "lead": "The case",
+     "prompt": "A study of an AI study-planner app asks students to share their app usage. The team decides to also record each student's location all day, since it is easy to collect and might be interesting later.",
+     "ask": "What is the main flaw?",
+     "choices": [
+      "Nothing, if students agree to the app's terms.",
+      "It collects sensitive data the study doesn't need, adding risk to students without a matching benefit.",
+      "Location data is too large to store.",
+      "The study should also record students' messages."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The Belmont Report's principle of beneficence asks researchers to maximize possible benefits and minimize possible harms. The ACM Code of Ethics (1.6) asks professionals to collect only the personal information that is needed. Data that is easy to collect still carries risk for the people it describes.",
+     "sources": [
+      {
+       "id": "belmont-1979",
+       "citation": "National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research. \"The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research.\" 1979.",
+       "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html"
+      },
+      {
+       "id": "acm-code-2018",
+       "citation": "Association for Computing Machinery. \"ACM Code of Ethics and Professional Conduct.\" 2018.",
+       "url": "https://www.acm.org/code-of-ethics"
+      }
+     ],
+     "moral": "Collect what you need, not what you can.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
   }
  ],
  "unlimited": [
@@ -4076,6 +4345,225 @@ window.ETHICSFABLES_BANK = {
     }
    ],
    "moral": "Consent is understanding and free choice, not just a signature.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-acc-011",
+   "serial": 61,
+   "concept": "accountability",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "acc-011",
+   "kind": "choice",
+   "type": "accountability",
+   "style": "assumption-check",
+   "label": "Accountability",
+   "lead": "Common belief",
+   "prompt": "If your software caused harm you never intended, you have no obligation to do anything about it.",
+   "ask": "Which statement matches what the codes and standards say?",
+   "choices": [
+    "Yes, as long as the software met its specification.",
+    "No. When harm is unintended, those responsible are still obliged to undo or reduce it as much as they can.",
+    "Yes. Only intended harm creates an obligation.",
+    "No. You must pay for any harm, whatever its cause."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The ACM Code of Ethics (principle 1.2, Avoid harm) recognizes that well-intended actions can lead to harm, and says that when harm is unintended, those responsible are obliged to undo or mitigate it as much as possible.",
+   "sources": [
+    {
+     "id": "acm-code-2018",
+     "citation": "Association for Computing Machinery. \"ACM Code of Ethics and Professional Conduct.\" 2018.",
+     "url": "https://www.acm.org/code-of-ethics"
+    }
+   ],
+   "moral": "Not meaning it doesn't mean not fixing it.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-aut-009",
+   "serial": 62,
+   "concept": "authorship",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "aut-009",
+   "kind": "choice",
+   "type": "authorship",
+   "style": "scene",
+   "label": "Authorship and Credit",
+   "lead": "The situation",
+   "prompt": "You build a product using an open-source library. To keep the code tidy, a teammate suggests deleting the library's license notice and credits.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Delete them. Open-source code is free to use however you like.",
+    "Stop using all open-source code.",
+    "Keep the license and credits, and follow the license's terms.",
+    "Delete them, as long as the product is free."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The ACM Code of Ethics (principle 1.5) asks professionals to respect the work required to produce new ideas, inventions, creative works and computing artifacts, credit the creators, and honor copyrights, licenses and other ways of protecting authors' work.",
+   "sources": [
+    {
+     "id": "acm-code-2018",
+     "citation": "Association for Computing Machinery. \"ACM Code of Ethics and Professional Conduct.\" 2018.",
+     "url": "https://www.acm.org/code-of-ethics"
+    }
+   ],
+   "moral": "Free to use isn't free of credit.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-pri-008",
+   "serial": 63,
+   "concept": "privacy",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "pri-008",
+   "kind": "choice",
+   "type": "privacy",
+   "style": "scene",
+   "label": "Privacy and Consent",
+   "lead": "The situation",
+   "prompt": "Your team has a large set of customer support chats, collected to resolve complaints. A manager suggests using them to train a marketing model.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "First check whether that use fits why the chats were collected and what customers were told, and get approval before reusing them.",
+    "Delete the chats, since any reuse is forbidden.",
+    "Go ahead. The company already has the data.",
+    "Go ahead, as long as the model is only used internally."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The ACM Code of Ethics (principle 1.6, Respect privacy) asks computing professionals to use personal information only for legitimate ends, to collect only what is needed, and to be open about how data is used. Data gathered for one purpose isn't automatically fair game for another.",
+   "sources": [
+    {
+     "id": "acm-code-2018",
+     "citation": "Association for Computing Machinery. \"ACM Code of Ethics and Professional Conduct.\" 2018.",
+     "url": "https://www.acm.org/code-of-ethics"
+    }
+   ],
+   "moral": "Data collected for one purpose isn't a blank check for the next.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-pri-009",
+   "serial": 64,
+   "concept": "privacy",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "pri-009",
+   "kind": "choice",
+   "type": "privacy",
+   "style": "spot-the-flaw",
+   "label": "Privacy and Consent",
+   "lead": "The case",
+   "prompt": "To save time, a team lead pastes a spreadsheet of coworkers' performance reviews into a public AI tool and asks for a summary of each person.",
+   "ask": "What is the main problem?",
+   "choices": [
+    "The team lead should have used a paid tool instead.",
+    "Confidential information about other people went to an outside service without their consent or the employer's permission.",
+    "The summary might be too short.",
+    "Nothing, as long as the summaries are accurate."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The ACM Code of Ethics (principle 1.7, Honor confidentiality) asks professionals to protect confidential information, except where it is evidence that a law, an organization's rules or the Code itself has been broken. Saving time isn't one of those exceptions. The NIST AI framework lists privacy values such as confidentiality and control among the things that should guide how AI is used. Pasting it into a tool is still disclosing it.",
+   "sources": [
+    {
+     "id": "acm-code-2018",
+     "citation": "Association for Computing Machinery. \"ACM Code of Ethics and Professional Conduct.\" 2018.",
+     "url": "https://www.acm.org/code-of-ethics"
+    },
+    {
+     "id": "nist-ai-rmf-2023",
+     "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+     "url": "https://doi.org/10.6028/NIST.AI.100-1"
+    }
+   ],
+   "moral": "Pasting it into a tool is sharing it.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-pri-011",
+   "serial": 65,
+   "concept": "privacy",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "pri-011",
+   "kind": "choice",
+   "type": "privacy",
+   "style": "spot-the-flaw",
+   "label": "Privacy and Consent",
+   "lead": "The case",
+   "prompt": "A study of an AI study-planner app asks students to share their app usage. The team decides to also record each student's location all day, since it is easy to collect and might be interesting later.",
+   "ask": "What is the main flaw?",
+   "choices": [
+    "Nothing, if students agree to the app's terms.",
+    "It collects sensitive data the study doesn't need, adding risk to students without a matching benefit.",
+    "Location data is too large to store.",
+    "The study should also record students' messages."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The Belmont Report's principle of beneficence asks researchers to maximize possible benefits and minimize possible harms. The ACM Code of Ethics (1.6) asks professionals to collect only the personal information that is needed. Data that is easy to collect still carries risk for the people it describes.",
+   "sources": [
+    {
+     "id": "belmont-1979",
+     "citation": "National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research. \"The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research.\" 1979.",
+     "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html"
+    },
+    {
+     "id": "acm-code-2018",
+     "citation": "Association for Computing Machinery. \"ACM Code of Ethics and Professional Conduct.\" 2018.",
+     "url": "https://www.acm.org/code-of-ethics"
+    }
+   ],
+   "moral": "Collect what you need, not what you can.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ef-u-wrk-002",
+   "serial": 66,
+   "concept": "work-and-people",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "wrk-002",
+   "kind": "choice",
+   "type": "work-and-people",
+   "style": "spot-the-flaw",
+   "label": "Work and People",
+   "lead": "The case",
+   "prompt": "A company plans to automate shift scheduling for its warehouse. To shape the system, the project team gathers input from managers and from customers who want faster deliveries.",
+   "ask": "Who is most clearly missing?",
+   "choices": [
+    "No one. Managers already speak for their staff.",
+    "The software vendor's sales team.",
+    "The warehouse workers whose schedules and jobs the system will change.",
+    "The company's competitors."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The ACM Code of Ethics opens by asking computing professionals to contribute to society and to human well-being, acknowledging that all people are stakeholders in computing. The NIST AI framework adds that views from a broad set of interested parties help identify risks and impacts. The people a system acts on are stakeholders, whether or not they asked for it.",
+   "sources": [
+    {
+     "id": "acm-code-2018",
+     "citation": "Association for Computing Machinery. \"ACM Code of Ethics and Professional Conduct.\" 2018.",
+     "url": "https://www.acm.org/code-of-ethics"
+    },
+    {
+     "id": "nist-ai-rmf-2023",
+     "citation": "National Institute of Standards and Technology. \"Artificial Intelligence Risk Management Framework (AI RMF 1.0).\" NIST AI 100-1, January 2023.",
+     "url": "https://doi.org/10.6028/NIST.AI.100-1"
+    }
+   ],
+   "moral": "The people a system acts on belong in the room.",
    "review": "reviewed",
    "puzzleVersion": 1
   }

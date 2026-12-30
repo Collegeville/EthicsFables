@@ -46,8 +46,8 @@
     impacts. The people a system acts on are stakeholders, whether or not they asked for it.
   sources: [acm-code-2018, nist-ai-rmf-2023]
   moral: The people a system acts on belong in the room.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: wrk-003
   type: work-and-people

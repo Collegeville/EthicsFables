@@ -98,6 +98,14 @@ function intoDays(list) {
 }
 
 // The weekday ramp the core expects: Monday 1 to Saturday 6, Sunday a capstone.
+// The next open day: the day after the last one built, but never a day whose date has come, since
+// players have already had a replay on it.
+function nextOpen(daily, firstDay, today) {
+  const next = daily.length ? Fables.addDays(daily.at(-1).date, 1) : firstDay;
+  const tomorrow = Fables.addDays(today, 1);
+  return daily.length && Fables.dayNumber(next) < Fables.dayNumber(tomorrow) ? tomorrow : next;
+}
+
 const weekday = (date) => ((new Date(`${date}T12:00:00Z`).getUTCDay() + 6) % 7) + 1;
 
 function buildBank(questions, content, { firstDay, today, committed, name }) {
@@ -128,12 +136,12 @@ function buildBank(questions, content, { firstDay, today, committed, name }) {
     };
     for (const { puzzleVersion, ...d } of inRange.filter((x) => Fables.dayNumber(x.date) > Fables.dayNumber(today))) {
       const qids = d.parts.map((p) => p.qid);
-      const next = daily.length ? Fables.addDays(daily.at(-1).date, 1) : firstDay;
+      const next = nextOpen(daily, firstDay, today);
       if (d.date !== next || !qids.every((id) => byId.has(id) && !used.has(id))) break;
       qids.forEach((id) => used.add(id));
       daily.push({ ...d, parts: withExtra(d.id, d.parts.map((p, k) => ({ id: p.id, ...toPuzzle(byId.get(qids[k]), content) }))) });
     }
-    let date = daily.length ? Fables.addDays(daily.at(-1).date, 1) : firstDay;
+    let date = nextOpen(daily, firstDay, today);
     const open = questions.filter((q) => !used.has(q.id) && !extraTypes.has(q.type));
     for (const group of intoDays(mixed(open, content.types))) {
       const serial = daily.length + 1;

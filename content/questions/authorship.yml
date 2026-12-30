@@ -192,8 +192,8 @@
     and honor copyrights, licenses and other ways of protecting authors' work.
   sources: [acm-code-2018]
   moral: Free to use isn't free of credit.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: aut-010
   type: authorship
